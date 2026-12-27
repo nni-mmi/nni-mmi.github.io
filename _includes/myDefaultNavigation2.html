@@ -1,0 +1,15 @@
+<div class="topTransitionTabs">
+  <nav>
+    {% for item in site.data.myNavigation %}
+      <a href="{{ item.link }}" {% if page.url == item.link %}style="color: red;"{% endif %}>
+        {{ item.name }}
+      </a>
+    {% endfor %}
+  </nav>
+</div>
+<style>
+  .topTransitionTabs{
+    counter-reset: myCounter;
+    display: frex;
+  }
+</style>
