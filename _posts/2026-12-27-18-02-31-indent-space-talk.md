@@ -1,7 +1,6 @@
 ---
 layout: myDefaultPageUseJekyll
 title: "インデントのスペース何文字バナシ"
-date: 2026-12-27 18:02:31
 ---
 
 # インデント何文字問題
