@@ -1,6 +1,6 @@
 ---
 layout: myDefaultPageUseJekyll
-title: "Jekyllを使おうバナシ"
+title: "CSS初学個人的メモ"
 ---
 
 
