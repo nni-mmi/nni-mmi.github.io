@@ -15,32 +15,3 @@ title: NNI-MMI-MINI-NII-KKI
     <iframe src="https://nni-mmi.github.io/soukosouko/README.md"></iframe>
   </div>
 </div>
-
-<style>
-  .homeContentGridBox{
-    display: grid;
-    grid-template-columns: auto auto;
-    min-width: auto;
-    min-height: auto;
-    max-width: auto;
-    max-height: auto;
-  }
-
-  .homeContentIconImg{
-    width: auto;
-    height: auto;
-    min-width: auto;
-    min-height: auto;
-    max-width: auto;
-    max-height: auto;
-  }
-
-  .homeContentString{
-    width: auto;
-    height: auto;
-    min-width: auto;
-    min-height: auto;
-    max-width: auto;
-    max-height: auto;
-  }
-</style>
