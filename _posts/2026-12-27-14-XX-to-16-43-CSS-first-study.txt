@@ -1,3 +1,9 @@
+---
+layout: myDefaultPageUseJekyll
+title: "Jekyllを使おうバナシ"
+---
+
+
 # CSS初学個人的なメモらーた
 
 何の{
