@@ -1,6 +1,7 @@
 ---
 layout: myDefaultPageUseJekyll
 title: "0002.2026-12-27-02 HTMLに再初学（ムジュンの仮面）"
+tags: HTML
 ---
 
 # HTMLについて
