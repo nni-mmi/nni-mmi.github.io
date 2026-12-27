@@ -1,7 +1,6 @@
 ---
 layout: myDefaultPageUseJekyll
 title: "新着記事自動更新サイドバー"
-date: 2026-12-27 18:16:47
 ---
 
 
