@@ -35,5 +35,5 @@ body{
   color: #E5E3E4;
   border: 1px solid #252627;
   border-radius: 12px;
-  white-space: pre-wrap;
+  /*white-space: pre-wrap;*/
 }
