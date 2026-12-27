@@ -1,38 +1,10 @@
 <!doctype html>
-<!--
-  ◼︎Jekyllについて
-  
-  {{ ... }}
-    Jekyllが使うテンプレート言語Liquidにて値を出力する記法。
-    Jekyllでサイトをビルドするとき、{{ ... }}の中を処理する。
-    例：{{ page.title }}と書けばpage.titleの値をHTMLに出力する。
-
-  {% for post in site.posts %}
-    Jekyllが使うテンプレート言語Liquidにて繰り返し処理の記法。
--->
 <html lang="ja">
-<!--
-  <html lang="ja">
-  HTML属性。ページの主な言語が日本語だと読み手（ブラウザや読み上げソフトなど）に伝える。
--->
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!--
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    HTML構文のよく使われるもの。ページの表示幅を端末の画面幅に合わせ、初期の拡大率を1にする。
-  -->
   <title>{{ page.title }}</title>
-  <!--  
-    {{ page.title }}
-    Jekyllテンプレート記法。Jekyllがサイトをビルド時に記事のfront matterに書いたタイトルに置き換える
-  -->
   <link rel="stylesheet" href="{{ '/style.css' | relative_url }}">
-  <!--  
-    "{{ '/style.css' | relative_url }}">
-    Jekyllテンプレート記法。|は「左の値を右のフィルターに渡す」という意味。
-    relative_urlはサイトの公開場所に合わせてURLを調整する。
-  -->
 </head>
 <body>
   <div class="layout">
@@ -44,15 +16,10 @@
             <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
           </li>
         {% endfor %}
-        <!--  
-          {% for post in site.posts limit:N %} 〜
-          Jekyllテンプレート記法。limit:Nで記事一覧から最新N件を順に取り出してリンクを作る
-        -->
       </ul>
     </aside>
-
     <main class="content">
-      {{ content }}  <!--  このcontetが各記事に置き換わる筈  -->
+      {{ content }}
     </main>
   </div>
 </body>
