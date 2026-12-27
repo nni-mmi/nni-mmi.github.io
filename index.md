@@ -7,4 +7,4 @@ title: NNI-MMI-MINI-NII-KKI
 
 トクにイミはナイんダナあ
 
-<img src="http://nni-mmi.github.io/assets/images/IMG_2162.jpeg">
+<img src="http://nni-mmi.github.io/assets/images/IMG_2162.jpeg" width="25%" height="25%">
