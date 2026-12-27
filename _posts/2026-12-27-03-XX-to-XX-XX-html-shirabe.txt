@@ -1,6 +1,6 @@
 ---
 layout: myDefaultPageUseJekyll
-title: "HTMLについて"
+title: "HTMLに再初学（ムジュンの仮面）"
 ---
 
 # HTMLについて
