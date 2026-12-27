@@ -1,6 +1,6 @@
 ---
 layout: myDefaultPageUseJekyll
-title: "CSS初学個人的メモ"
+title: "0003.2026-12-27-14 CSS初学個人的メモ"
 ---
 
 
