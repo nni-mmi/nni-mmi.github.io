@@ -1,5 +1,5 @@
 ---
-layout: myDefaultPageUseJekyll
+layout: post
 title: "0006.2026-12-27-18 インデントのスペース何文字バナシ"
 ---
 
