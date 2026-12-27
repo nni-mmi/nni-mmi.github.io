@@ -1,67 +1,25 @@
 <!DOCTYPE html>
-
 <html>
-
     <head>
-    
         <meta charset="UTF-8">
-        
+        <meta name="viewport" content="width=device-width, initial-scale=1">    //デバイスページ調整布石
+        <link rel="stylesheet" href="styleCommon.css"> 
         <title>NNI-MMI-MINI-NII-KKI</title>
-
-        <div class="styleDeBGCnurinuri">
-            CSS背景塗り塗りテスト
-        </div>
-        
-        <style>
-            background-color: #002726;
-
-            .styleDeBGCnurinuri{
-                background: #002726;
-                border: 1px solid #999;
-                height: 128px;
-            }
-
-            .sideBar {
-                background-color:#111111;
-                width:128px;
-                height:320px;
-                text-align:center;
-            } 
-
-            .mainContent {
-            　　　　background-color:#333333;
-            　　　　width:256px;
-            　　　　height:320px;
-            　　　　text-align:center;
-            　　　　margin-right:10px;
-            }
-
-            article {
-            　　　　display:flex;
-            }
-            
-        </style>
-        
+        // background: #002726; #111111; #333333;        
     </head>
-    
-    <body>
-                
-        <article>
-            <div class="sideBar">
-                <p>サイドバーでバーテンがバーっと点灯ぴっかぴか</p>
-                <h3>リンクな</h3>
-                <a href="https://nni-mmi.github.io/README.md">デイナマヨオタワシ</a><br></br>
-                <a href="https://nni-mmi.github.io/_posts/2026-12-27-bazoro222222.md">トステクンリジキノロゾバ</a><br></br>
-                <a href="https://nni-mmi.github.io/_posts/2026-12-27-html-shirabe">トステクンリノルエムエイテチイエ</a><br></br>
-              </div> 
-            <div class="mainContent">
-                <h1>メインコンテンツンツホウシ</p>
-                <h3>んうぇるかあむ</h1>
-                <p>ひっひっひっひっ 千</p><br></br>
-                <p></p>
-            </div>
-        </article>
-    
-    </body>
-
+    <body>     
+        <div class="layout">    // divは意味的括りを持たせる為のタグcssやjsやphp等からも指名可能になるドン
+            <aside class="sideBar">    // asideは捕捉的な内容であることを読み手に役割明示するdivみたいなもん
+                <h2>最新記事</h2>
+                <ul>
+                <li><a href="https://nni-mmi.github.io/_posts/2026-12-27-html-shirabe.md"">MTML再初学（超矛盾！ 瀕死の略）</a></li>
+                <li><a href="https://nni-mmi.github.io/_posts/2026-12-27-bazoro222222.md">場ゾロって何ゾロねってハナシ</a></li>
+                </ul>
+            </aside>
+            <main class="mainContent">    // mainは主要項目であることを読み手に役割明示するdivみたいなもんじゃよ
+                <h1>NII-MII-MINI-NII-KKI</h1>
+                <p>よをこそおいでやすりましたくんろでんがなじゃのう</p>
+            </main>
+        </div>    
+    </body>    
 </html>
