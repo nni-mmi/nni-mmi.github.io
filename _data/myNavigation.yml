@@ -1,6 +1,6 @@
-- name: Home
+- name: いつか帰るところ　
   link: /
-- name: About
+- name: なあんにもないところ　
   link: /myAbout.html
-- name: Blog
+- name: すべてを見渡すところ
   link: /myBlog.html
