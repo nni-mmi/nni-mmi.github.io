@@ -3,6 +3,10 @@
   background-color: #242526;
 }
 
+body{
+  background-color: #242526;
+}
+
 .layout {
   display: grid;
   grid-template-columns: minmax(100px, 25%) minmax(0, 1fr);
