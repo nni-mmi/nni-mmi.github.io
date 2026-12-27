@@ -36,6 +36,26 @@ a:visited{
   border-radius: 12px;
 }
 
+.profile{
+  display: block;
+  min-height: 0;
+  padding: clamp(0.5rem, 2vh, 1.25rem);
+  color: #E5E3E4;
+  background-color: #222222;
+  border: 1px solid #837969;
+  border-radius: 12px;
+}
+
+.listOfLastedArticles{
+  display: block;
+  min-height: 0;
+  padding: clamp(0.75rem, 3vh, 1.5rem);
+  color: #E5E3E4;
+  background-color: #222222;
+  border: 1px solid #837969;
+  border-radius: 12px;
+}
+
 .content {
   min-width: 0;
   padding: clamp(0.75rem, 3vw, 1.5rem);
