@@ -1,6 +1,6 @@
 - name: Home
   link: /
 - name: About
-  link: /about.md
+  link: /myAbout.html
 - name: Blog
   link: /myBlog.html
