@@ -1,0 +1,9 @@
+{% comment %}
+<div class=tabsParent"">
+  <label>
+    <input type="radio" name="tabRadioButton" checked>{{ item.name }}
+  </label>
+  <div class="tabContent">
+    {{ item.link }}
+  </div>
+</div>
