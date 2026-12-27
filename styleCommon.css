@@ -12,7 +12,7 @@
 }
 
 .sideBar {
-    min-width: 375px;
+    min-width: 0px;    /* iPhoneSE合わせで375pxだとうまくいかない。ナンデダロナー */
     padding: clamp(0.5rem, 2vw, 1.25rem);    /*  remはhtmlの文字サイズを基準にした単位で、ブラウザの設定でhtmlの文字サイズとかは可変である。 */
     background: #f4f6f8;    /*  背景色を設定 */
     border: 1px solid #e2e6ea; /*  枠線の */
@@ -20,7 +20,7 @@
 }
 
 .mainContent {
-    min-width: 375px;
+    min-width: 0px;
     padding: clamp(0.75rem, 3vw, 1.5rem);    /*  remはブラウザの拡大表示も別途反映される。pxもブラウザが扱うCSS単位なので設定依存らしい？ */
     border: 1px solid #e2e6ea;
     border-radius: 12px;
