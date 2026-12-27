@@ -14,14 +14,14 @@
 .sidebar {
   min-width: 0;
   padding: clamp(0.5rem, 2vw, 1.25rem);
-  background: #f4f6f8;
-  border: 1px solid #e2e6ea;
+  background: #242526;
+  border: 1px solid #111111;
   border-radius: 12px;
 }
 
 .content {
   min-width: 0;
   padding: clamp(0.75rem, 3vw, 1.5rem);
-  border: 1px solid #e2e6ea;
+  border: 1px solid #111111;
   border-radius: 12px;
 }
