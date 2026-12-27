@@ -1,6 +1,6 @@
 ---
 layout: myDefaultPageUseJekyll
-title:  "0000.2026-12-27-00 場ゾロの自分理解"
+title:  "0000.2026-12-27-00 私を読まないで"
 ---
 
 # やぁ⚪︎⚪︎
