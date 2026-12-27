@@ -1,27 +1,27 @@
-* {    // *は全ての要素を選ぶセレクター。HTMLにあるdivやらほぼすべての要素に同じ指定を適用すると
-    box-sizing: border-box;    // 幅高さの計算方法は何を含めるかに対して、枠線迄含めた箱の大きさを指定
+* {    /*  *は全ての要素を選ぶセレクター。HTMLにあるdivやらほぼすべての要素に同じ指定を適用すると */
+    box-sizing: border-box;    /*  幅高さの計算方法は何を含めるかに対して、枠線迄含めた箱の大きさを指定 */
 }
 
 .layout {
-    display: grid;    // グリッド使うよー、当要素をグリッドレイアウトの親にし直下子要素がグリッドセルへ
-    grid-template-columns: minmax(100px, 25%) minmax(0, 1fr);    // グリ列左最低100最大親の25%1frは余り
-    gap: clamp(0.5rem, 3vw, 2rem);    // 列や行の間隔指定。clamp中央引数は基準値でvwは画面表示幅1%
-    max-width: 1100px;    // 最大幅の指定。↑の話だがremはページの基準文字サイズの単位で通常は16px相当
-    margin: 1rem auto;    // 要素外側の余白。値を二つ書くと順に「上下」「左右」。autoなら余り均等分配
-    padding: 0 0.75rem;    // 要素内側の余白。値二つはry。画面端に内容がぴったりくっつくの防ぐ為。
+    display: grid;    /*  グリッド使うよー、当要素をグリッドレイアウトの親にし直下子要素がグリッドセルへ */
+    grid-template-columns: minmax(100px, 25%) minmax(0, 1fr);    /*  グリ列左最低100最大親の25%1frは余り */
+    gap: clamp(0.5rem, 3vw, 2rem);    /*  列や行の間隔指定。clamp中央引数は基準値でvwは画面表示幅1% */
+    max-width: 1100px;    /*  最大幅の指定。↑の話だがremはページの基準文字サイズの単位で通常は16px相当 */
+    margin: 1rem auto;    /*  要素外側の余白。値を二つ書くと順に「上下」「左右」。autoなら余り均等分配 */
+    padding: 0 0.75rem;    /*  要素内側の余白。値二つはry。画面端に内容がぴったりくっつくの防ぐ為。 */
 }
 
 .sideBar {
     min-width: 375px;
-    padding: clamp(0.5rem, 2vw, 1.25rem);    // remはhtmlの文字サイズを基準にした単位で、ブラウザの設定でhtmlの文字サイズとかは可変である。
-    background: #f4f6f8;    // 背景色を設定
-    border: 1px solid #e2e6ea; // 枠線の
+    padding: clamp(0.5rem, 2vw, 1.25rem);    /*  remはhtmlの文字サイズを基準にした単位で、ブラウザの設定でhtmlの文字サイズとかは可変である。 */
+    background: #f4f6f8;    /*  背景色を設定 */
+    border: 1px solid #e2e6ea; /*  枠線の */
     border-radius: 12px;
 }
 
 .mainContent {
     min-width: 375px;
-    padding: clamp(0.75rem, 3vw, 1.5rem);    // remはブラウザの拡大表示も別途反映される。pxもブラウザが扱うCSS単位なので設定依存らしい？
+    padding: clamp(0.75rem, 3vw, 1.5rem);    /*  remはブラウザの拡大表示も別途反映される。pxもブラウザが扱うCSS単位なので設定依存らしい？ */
     border: 1px solid #e2e6ea;
     border-radius: 12px;
 }
