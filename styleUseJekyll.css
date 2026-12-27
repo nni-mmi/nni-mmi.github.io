@@ -9,12 +9,13 @@
   max-width: 1100px;
   margin: 1rem auto;
   padding: 0 0.75rem;
+  background-color: #242526;
 }
 
 .sidebar {
   min-width: 0;
   padding: clamp(0.5rem, 2vw, 1.25rem);
-  background: #242526;
+  background-color: #252627;
   border: 1px solid #111111;
   border-radius: 12px;
 }
@@ -22,6 +23,8 @@
 .content {
   min-width: 0;
   padding: clamp(0.75rem, 3vw, 1.5rem);
+  background-color: #262728;
+  color: #E5E3E4;
   border: 1px solid #111111;
   border-radius: 12px;
   white-space: pre-wrap;
