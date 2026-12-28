@@ -1,3 +1,4 @@
+{% if page.date %}
 <p class="post-meta">
   公開：
   <time datetime="{{ page.date | date: '%Y-%m-%d %H:%M' }}">
@@ -11,6 +12,7 @@
     </time>
   {% endif %}
 </p>
+{% endif %}
 
 
 {% comment %} <!-- 記事のふろんとめったーに更新時にこれを貼る
