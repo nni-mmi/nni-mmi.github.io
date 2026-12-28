@@ -2,7 +2,9 @@
 layout: myDefaultPageUseJekyll
 title: すべてを見渡すところ
 ---
-<h1>Latest Posts</h1>
+<h1>記事一覧　新着順</h1>
+
+<p>投稿数: {{ site.posts | size }}</p><br>
 
 <ul>
   {% for post in site.posts %}
