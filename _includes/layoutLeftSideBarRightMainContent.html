@@ -39,9 +39,9 @@
 }
 
 .sidebar {
-  /*display: grid;
+  {% comment %}/*display: grid;
   grid-template-rows: repeat(auto-fit, minmax(110px, 1fr));
-  gap: 1rem;*/
+  gap: 1rem;*/{% endcomment %}
   min-width: 0;
   padding: clamp(0.5rem, 2vw, 1.25rem);
   color: #E5E3E4;
@@ -52,9 +52,11 @@
 
   {% comment %}/*
 */{% endcomment %}
+   
+{% comment %}{% endcomment %}
 
 .profile{
-  /*display: block;*/
+  {% comment %}/*display: block;*/{% endcomment %}
   min-height: 0;
   padding: clamp(0.5rem, 2vh, 1.25rem);
   margin: 1rem 0.5rem;
@@ -65,7 +67,7 @@
 }
 
 .listOfLastedArticles{
-  /*display: block;*/
+  {% comment %}/*display: block;*/{% endcomment %}
   min-height: 0;
   font-size: 0.75rem;
   padding: clamp(0.5rem, 2vh, 1rem);
@@ -95,6 +97,6 @@
   color: #E5E3E4;
   border: 1px solid #837969;
   border-radius: 12px;
-  /*white-space: pre-wrap;*/
+  {% comment %}/*white-space: pre-wrap;*/{% endcomment %}
 }
 </style>
