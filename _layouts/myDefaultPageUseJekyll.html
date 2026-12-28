@@ -35,17 +35,17 @@
 
     const weekday = ["Sun.", "Mon.", "Tue.", "Wed.", "Thu.", "Fri.", "Sat"]
 
-    let stringCurrentDate = '現在日時は '
+    let stringPrefixDscrpt = '現在日時は '
     let stringHyphen = '-'
     let stringColon = ':'
     let stringSpace = ' '
     let stringJST = '+900'
     
-    let stringUTC = stringCurrentDate + year + stringHyphen + 
+    let stringCurrentDate = stringPrefixDscrpt + year + stringHyphen + 
       month + stringHyphen + date + stringHyphen + hours + stringColon + 
       minutes + stringColon + second + stringSpace + stringJST + stringSpace + weekday[day]
     
-    alert(stringUTC)
+    alert(stringCurrentDate)
   </script>
 </body>
 </html>
