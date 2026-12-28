@@ -41,9 +41,10 @@
     let stringSpace = ' '
     let stringJST = '+900'
     
-    let stringCurrentDate = stringPrefixDscrpt + year + stringHyphen + month + stringHyphen + date + stringHyphen + hours + stringColon + minutes + stringColon + second + stringSpace + stringJST + stringSpace + weekday[day]
+    let stringCurrentDate = stringPrefixDscrpt + year + '-' + month + '-' + date + '-' + hours + ':' + minutes + ':' + second + ' +0900 ' + weekday[day]
     
     alert(stringCurrentDate)
+  
   </script>
 </body>
 </html>
