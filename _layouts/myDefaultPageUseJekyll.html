@@ -22,8 +22,30 @@
     let stringTest = '(マジックナンバー)'
     let stringTest2 = '(ってなんじゃろな？　ところで今は→)'
     let stringJoined = stringTest + numTest2 + stringTest2 + currentDate
+
+    let year    = currentDate.getFullYear()
+    let month   = currentDate.getMonth() + 1
+    let date    = currentDate.getDate()
+
+    let day     = currentDate.getDay()
+
+    let hours   = formatTime(currentDate.getHours())
+    let minutes = formatTime(currentDate.getMinutes())
+    let second  = formatTime(currentDate.getSeconds())
+
+    const weekday = ["Sun.", "Mon.", "Tue.", "Wed.", "Thu.", "Fri.", "Sat"]
+
+    let stringCurrentDate = '現在日時は '
+    let stringHyphen = '-'
+    let stringColon = ':'
+    let stringSpace = ' '
+    let stringJST = '+900'
     
-    alert(stringJoined)
+    let stringUTC = stringCurrentDate + year + stringHyphen + 
+      month + stringHyphen + date + stringHyphen + hours + stringColon + 
+      minutes + stringColon + second + stringSpace + stringJST + stringSpace + weekday[day]
+    
+    alert(stringUTC)
   </script>
 </body>
 </html>
