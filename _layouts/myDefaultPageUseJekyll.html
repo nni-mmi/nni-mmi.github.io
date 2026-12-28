@@ -5,6 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="{{ '/styleUseJekyll.css' | relative_url }}">
   <title>{{ site.title}}::{{ page.title }}</title>
+  <script>
+    function formatTime(val) {
+      return ("0" + val).slice(-2);
+    }
+  </script>
 </head>
 <body>  
   {% include topInfoHeader.html %}
