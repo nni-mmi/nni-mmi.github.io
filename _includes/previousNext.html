@@ -1,0 +1,9 @@
+<nav class="post-navigation" aria-label="激しく前後記事の遷移">
+  {% if page.previous %}
+    <a href="{{ page.previous.url | relative_url }}">← 前の記事</a>
+  {% endif %}
+
+  {% if page.next %}
+    <a href="{{ page.next.url | relative_url }}">次の記事 →</a>
+  {% endif %}
+</nav>
