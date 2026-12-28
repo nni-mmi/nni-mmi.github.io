@@ -15,4 +15,4 @@
   tabUrl = 0;
 
   document.write("タイトルとURLを書き出すつもり終了");
-}());
+})();
