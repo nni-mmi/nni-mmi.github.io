@@ -4,8 +4,8 @@ title: 動くところ　
 ---
 
 <script>
-//(function () {  
-  // console.log("テストなのよー\n")
+{% comment %}/* (function () {  */
+  /*console.log("テストなのよー\n")*/{% endcomment %}
   
   document.write("直書きのやつ開始\r")
   
@@ -61,7 +61,7 @@ title: 動くところ　
   document.write(year, month, date, hour, minute, second, weekday[day])
 
   document.write("直書きのやつ終了")
-//})();
+{% comment %}//})();{% endcomment %}
 </script>
 
 {% include jsCaller.html %}
