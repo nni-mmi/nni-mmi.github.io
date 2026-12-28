@@ -1,6 +1,6 @@
 ---
 layout: myDefaultPageUseJekyll
-title: "2026-12-27-02 HTMLに再初学（ムジュンの仮面）"
+title: "HTMLに再初学（ムジュンの仮面）"
 date: 2026-12-27 02:30:30 +0900
 updated: 2026-12-28 17:13:43 +0900
 article_id: 2
