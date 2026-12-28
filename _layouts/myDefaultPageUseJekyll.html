@@ -27,6 +27,12 @@
           {% endfor %}
         </ul>
       </div>
+      <div class="postCardAreaOnSidebar">
+        {% include postCard.html %}
+      </div>
+      <div class="listOfPostsByTagAreaOnSideBar">
+        {% listOfPostsByTag.html %}
+      </div>
     </aside>
     <main class="content">
       {% include postDateAndUpdate.html %}
