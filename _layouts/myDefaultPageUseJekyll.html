@@ -48,8 +48,18 @@
     let tabTitle = tabInfo.title
     let tabUrl = tabInfo.url
     let strMdTtlAUrl = '(' + tabTitle + ')[' + tabUrl + ']( ' + stringCurrentDate + ' )'
-
-  alert(strMdTtlAUrl)
+    alert(strMdTtlAUrl)
+    currentTab = 0
+    tabTitle = 0
+    tabUrl = 0
+    strMdTtlAUrl = 0
+  }).catch(function(error) {
+    alert("エラー:");
+    currentTab = 0
+    tabTitle = 0
+    tabUrl = 0
+    strMdTtlAUrl = 0
+  });
     
   currentTab = 0
   tabTitle = 0
