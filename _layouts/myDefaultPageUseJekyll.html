@@ -39,8 +39,10 @@
     let second  = formatTime(currentDate.getSeconds())
 
     const weekday = ["Sun.", "Mon.", "Tue.", "Wed.", "Thu.", "Fri.", "Sat"]
+
+    let stringCurrentDate = ' '+year+'-'+month+'-'+date+'-'+hours+':'+minutes+':'+second+' +0900 '+weekday[day]
     
-    alert(date)
+    alert(stringCurrentDate)
   
   </script>
 </body>
