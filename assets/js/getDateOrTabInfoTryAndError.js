@@ -1,28 +1,37 @@
 <script>
-    function formatTime(val) {
-      return ("0" + val).slice(-2);
-    }
     
+  (() => {
+    
+    {% comment %}/*
     let numTest2 = 314
     const currentDate = new Date()
     let stringTest = '(マジックナンバー)'
     let stringTest2 = '(ってなんじゃろな？　ところで今は→)'
     let stringJoined = stringTest + numTest2 + stringTest2 + currentDate
+    */{% endcomment %};
 
-    let year    = currentDate.getFullYear()
-    let month   = currentDate.getMonth() + 1
-    let date    = currentDate.getDate()
+    function formatTime(val) {
+      return ("0" + val).slice(-2);
+    }
+    
+    let year    = currentDate.getFullYear();
+    let month   = currentDate.getMonth() + 1;
+    let date    = currentDate.getDate();
 
-    let day     = currentDate.getDay()
+    let day     = currentDate.getDay();
 
-    let hours   = formatTime(currentDate.getHours())
-    let minutes = formatTime(currentDate.getMinutes())
-    let second  = formatTime(currentDate.getSeconds())
+    let hours   = formatTime(currentDate.getHours());
+    let minutes = formatTime(currentDate.getMinutes());
+    let second  = formatTime(currentDate.getSeconds());
 
-    const weekday = ["Sun.", "Mon.", "Tue.", "Wed.", "Thu.", "Fri.", "Sat"]
+    const weekday = ["Sun.", "Mon.", "Tue.", "Wed.", "Thu.", "Fri.", "Sat"];
 
-    let stringCurrentDate = ' '+year+'-'+month+'-'+date+'-'+hours+':'+minutes+':'+second+' +0900 '+weekday[day] 
+    let stringCurrentDate = ' '+year+'-'+month+'-'+date+'-'+hours+':'+minutes+':'+second+' +0900 '+weekday[day];
 
+    const data = stringCurrentDate;
+    alert(data);
+    navigator.clipboard?.writeText(`${data}`);
+      
 {% comment %}/*
   let currentTab = browser.tabs.getCurrent()
   
@@ -49,6 +58,6 @@
   strMdTtlAUrl = 0
 {% comment %}*/
 
-  alert(stringCurrentDate)
-  
-  </script>
+  })();
+      
+</script>
