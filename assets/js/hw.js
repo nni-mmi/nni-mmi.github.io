@@ -1,0 +1,1 @@
+console.log(typeof 'hell oh ignore death and fuckin chikin margin origin packin kitchen menchin doradora iipeekoo tsumo ittsu soshite vent car')
