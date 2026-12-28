@@ -51,6 +51,7 @@ a:visited{
 .listOfLastedArticles{
   display: block;
   min-height: 0;
+  font-size: 8px;
   padding: clamp(0.75rem, 3vh, 1.5rem);
   color: #E5E3E4;
   background-color: #222222;
