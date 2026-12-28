@@ -1,8 +1,10 @@
-- name: いつか帰るところ　
+- name: いつも出ていくところ
   link: /
-- name: なあんにもないところ　
+- name: 全てがここにあるます
   link: /myAbout.html
-- name: すべてを見渡すところ
+- name: 行き止まる
   link: /myBlog.html
-- name: いろいろ試すところ
+- name: 試せなくて涙
   link: /myTry.html
+- name: 動かないところ
+  link: /myScript.html
