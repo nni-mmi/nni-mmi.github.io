@@ -1,4 +1,4 @@
-(function (){
+{% comment %}/* (function () */{{% endcomment %}
 document.write("日付を書き出すつもり開始")
 
 const currentDate = new Date()
@@ -19,4 +19,4 @@ document.write(`${year}-${month}-${date}-${hour}:${minute}:${second} +900 ${week
 
 document.write("日付を書き出すつもり終了")
 
-})()
+{% comment %}/* })() */{{% endcomment %}
