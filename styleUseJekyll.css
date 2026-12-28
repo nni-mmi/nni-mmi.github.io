@@ -29,9 +29,8 @@ a:visited{
 
 .sidebar {
   min-width: 0;
-  min-height: 0;
   padding: clamp(0.5rem, 2vw, 1.25rem);
-  margin: 0.5rem auto;
+  margin: 0.1rem 0.2rem;
   color: #E5E3E4;
   background-color: #242526;
   border: 1px solid #837969;
