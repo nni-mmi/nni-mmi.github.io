@@ -15,6 +15,9 @@ title: すべてを見渡すところ
   {% endfor %}
 </ul>
 
+
+
+
 <div class="post-grid">
   {% for post in site.posts %}
     {% assign serial = site.posts.size | minus: forloop.index0 %}
@@ -32,3 +35,63 @@ title: すべてを見渡すところ
     </article>
   {% endfor %}
 </div>
+
+
+
+
+<style>
+
+.post-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.post-card {
+  position: relative;
+  min-height: 150px;
+  padding: 2rem 1rem 2.25rem;
+  display: grid;
+  place-items: center;
+  background: #fff;
+  border: 1px solid #dfe4ea;
+  border-radius: 14px;
+  box-shadow: 0 3px 12px rgb(0 0 0 / 6%);
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+.post-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgb(0 0 0 / 12%);
+}
+
+.post-card__number,
+.post-card__date {
+  position: absolute;
+  color: #667085;
+  font-size: 0.75rem;
+}
+
+.post-card__number {
+  top: 0.75rem;
+  right: 0.85rem;
+}
+
+.post-card__date {
+  bottom: 0.75rem;
+  left: 0.85rem;
+}
+
+.post-card__title {
+  color: #1d2939;
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+}
+
+.post-card__title:hover {
+  text-decoration: underline;
+}
+
+</style>
