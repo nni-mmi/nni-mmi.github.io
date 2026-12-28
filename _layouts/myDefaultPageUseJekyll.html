@@ -7,7 +7,11 @@
   <title>{{ site.title}} " " {{ page.title }}</title>
 </head>
 <body>
+  
   {% include myDefaultNavigation.html %}
+  {% include siteNav.html %}
+  {% include previousNext.html %}
+  
   <div class="layout">
     <aside class="sidebar">
       <div class="profile">
@@ -25,9 +29,14 @@
       </div>
     </aside>
     <main class="content">
+      {% include postDateAndUpdate.html %}
       {{ content }}
     </main>
   </div>
-{% include myDefaultNavigation.html %}
+  
+  {% include previousNext.html %}
+  {% include siteNav.html %}
+  {% include myDefaultNavigation.html %}
+  
 </body>
 </html>
