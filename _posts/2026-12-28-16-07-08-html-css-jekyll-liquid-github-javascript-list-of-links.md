@@ -1,8 +1,16 @@
 ---
 layout: myDefaultPageUseJekyll
-title: "templateTest"
+title: "HTML/CSS/Jekyll/Liquid/GitHub/Javascriptリンク集"
 date: 2026-12-28 16:07:08 +0900
-updated: 2026-12-28 17:24:15 +0900
+updated: 
+  - date: 2026-12-28 17:24:15 +0900
+    note: tag修正
+  - date: 2026-12-28 23:13:55
+    note: リンク集化
+  - date: 2026-12-28 23:15:30
+    note: ディスクリプション部分の文の加筆修正
+  - date: 2026-12-28 23:21:34
+    note: 名前の変更
 article_id: 7
 published: true
 tags:
