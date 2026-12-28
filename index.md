@@ -16,6 +16,8 @@ title: NNI-MMI-MINI-NII-KKI
   </div>
 </div>
 
+{% include postCard.html %}
+
 <style>
 .homeContentGridBox{
   display: grid;
