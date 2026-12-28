@@ -14,3 +14,21 @@ title: すべてを見渡すところ
     </li>
   {% endfor %}
 </ul>
+
+<div class="post-grid">
+  {% for post in site.posts %}
+    {% assign serial = site.posts.size | minus: forloop.index0 %}
+
+    <article class="post-card">
+      <span class="post-card__number">No. {{ serial }}</span>
+
+      <a class="post-card__title" href="{{ post.url | relative_url }}">
+        {{ post.title }}
+      </a>
+
+      <time class="post-card__date" datetime="{{ post.date | date: '%Y-%m-%d' }}">
+        {{ post.date | date: "%Y-%m-%d" }}
+      </time>
+    </article>
+  {% endfor %}
+</div>
