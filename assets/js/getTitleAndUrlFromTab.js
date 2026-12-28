@@ -6,3 +6,7 @@ currentTab.then(function(tabInfo) {
   document.write("タブのタイトル:", tabTitle);
   document.write("タブのURL:", tabUrl);
   document.write("(", tabTitle, ")[", tabUrl, "]");
+
+currentTab = 0;
+tabTitle = 0;
+tabUrl = 0;
