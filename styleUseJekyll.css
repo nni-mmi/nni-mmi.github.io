@@ -39,8 +39,11 @@ a:visited{
   border-radius: 12px;
 }
 
+  {% comment %}/*
+*/{% endcomment %}
+
 .profile{
-  display: block;
+  /*display: block;*/
   min-height: 0;
   padding: clamp(0.5rem, 2vh, 1.25rem);
   /*margin: 0.1rem 0.5rem;*/
@@ -51,7 +54,7 @@ a:visited{
 }
 
 .listOfLastedArticles{
-  display: block;
+  /*display: block;*/
   min-height: 0;
   font-size: 1rem;
   padding: clamp(0.75rem, 3vh, 1.5rem);
