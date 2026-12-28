@@ -1,0 +1,39 @@
+
+{% comments %}<!-- 使う場合の呼び出し側（default）側
+
+{% include site-nav.html %}
+<main class="content">{{ content }}</main>
+{% include site-nav.html %}
+
+-->{% commentsend %}
+
+<nav class="site-nav" aria-label="サイト内ナビゲーション">
+  <a href="{{ '/' | relative_url }}">ホーム</a>
+  <a href="{{ '/about/' | relative_url }}">アバウト</a>
+  <a href="{{ '/articles/' | relative_url }}">記事一覧</a>
+</nav>
+
+
+<style>
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0.75rem;
+  background: #f4f6f8;
+  border-radius: 12px;
+}
+
+.site-nav a {
+  padding: 0.55rem 0.9rem;
+  color: #344054;
+  background: white;
+  border: 1px solid #dfe4ea;
+  border-radius: 999px;
+  text-decoration: none;
+}
+
+.site-nav a:hover {
+  background: #eaf1ff;
+}
+</style>
