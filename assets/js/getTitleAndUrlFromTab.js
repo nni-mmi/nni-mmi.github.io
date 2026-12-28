@@ -1,4 +1,6 @@
 (function () {
+  document.write("タイトルとURLを書き出すつもり開始");
+  
   let currentTab = browser.tabs.getCurrent();
   
   currentTab.then(function(tabInfo) {
@@ -11,4 +13,6 @@
   currentTab = 0;
   tabTitle = 0;
   tabUrl = 0;
+
+  document.write("タイトルとURLを書き出すつもり終了");
 }());
