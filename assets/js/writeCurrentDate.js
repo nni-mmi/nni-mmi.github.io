@@ -1,3 +1,5 @@
+(function () {
+document.write("日付を書き出すつもり開始");
 
 const currentDate = new Date();
 
@@ -14,3 +16,7 @@ let second  = formatTime(currentDate.getSeconds());
 const weekday = ["Sun.", "Mon.", "Tue.", "Wed.", "Thu.", "Fri.", "Sat"];
 
 document.write(`${year}-${month}-${date}-${hour}:${minute}:${second} +900 ${weekday[day]}`)
+
+document.write("日付を書き出すつもり終了");
+
+}();
