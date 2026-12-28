@@ -1,10 +1,10 @@
-- name: いつも出ていくところ
+- name:  いつも出ていくところ　
   link: /
-- name: 全てがここにあるます
+- name:  全てがここにあるます　
   link: /myAbout.html
-- name: 行き止まる
+- name:  行き止まる 
   link: /myBlog.html
-- name: 試せなくて涙
+- name:  試せなくて涙 
   link: /myTry.html
-- name: 動かないところ
+- name:  動かないところ 
   link: /myScript.html
