@@ -2,7 +2,7 @@
   {% for post in site.posts %}
     {% assign serial-post-bar = site.posts.size | minus: forloop.index0 %}
     
-    <button type="button" class="post-bar-button">
+    <button type="button" class="post-bar-button" onclick="location.href='{{ post.url }}'">
       
       <span class="post-bar-button__number">No. {{ serial-post-bar }}</span>
       
