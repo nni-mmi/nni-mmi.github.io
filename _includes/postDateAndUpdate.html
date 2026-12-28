@@ -1,13 +1,13 @@
 <p class="post-meta">
   公開：
-  <time datetime="{{ page.date | date: '%Y-%m-%d' }}">
-    {{ page.date | date: "%Y-%m-%d" }}
+  <time datetime="{{ page.date | date: '%Y-%m-%d %H:%M' }}">
+    {{ page.date | date: "%Y-%m-%d %H:%M" }}
   </time>
 
   {% if page.updated %}
     更新：
-    <time datetime="{{ page.updated | date: '%Y-%m-%d' }}">
-      {{ page.updated | date: "%Y-%m-%d" }}
+    <time datetime="{{ page.updated | date: '%Y-%m-%d %H:%M' }}">
+      {{ page.updated | date: "%Y-%m-%d %H:%M" }}
     </time>
   {% endif %}
 </p>
