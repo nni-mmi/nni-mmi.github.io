@@ -34,16 +34,8 @@
     let second  = formatTime(currentDate.getSeconds())
 
     const weekday = ["Sun.", "Mon.", "Tue.", "Wed.", "Thu.", "Fri.", "Sat"]
-
-    let stringPrefixDscrpt = '現在日時は '
-    let stringHyphen = '-'
-    let stringColon = ':'
-    let stringSpace = ' '
-    let stringJST = '+900'
     
-    let stringCurrentDate = stringPrefixDscrpt + year + '-' + month + '-' + date + '-' + hours + ':' + minutes + ':' + second + ' +0900 ' + weekday[day]
-    
-    alert(stringCurrentDate)
+    alert(date)
   
   </script>
 </body>
