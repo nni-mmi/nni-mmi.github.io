@@ -68,30 +68,3 @@ a:visited{
   border-radius: 12px;
   /*white-space: pre-wrap;*/
 }
-
-.homeContentGridBox{
-  display: grid;
-  grid-template-columns: auto auto;
-  min-width: auto;
-  min-height: auto;
-  max-width: auto;
-  max-height: auto;
-}
-
-.homeContentIconImg{
-  width: auto;
-  height: auto;
-  min-width: auto;
-  min-height: auto;
-  max-width: auto;
-  max-height: auto;
-}
-
-.homeContentString{
-  width: auto;
-  height: auto;
-  min-width: auto;
-  min-height: auto;
-  max-width: auto;
-  max-height: auto;
-}
