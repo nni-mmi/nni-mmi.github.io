@@ -4,7 +4,10 @@ title: 動くところ　
 ---
 
 <script>
-
+  
+alert("aaaaaaa");
+document.write("aaaaaaa");
+  
 const currentDate = new Date();
 
 let year    = currentDate.getFullYear();
@@ -19,6 +22,6 @@ let second  = formatTime(currentDate.getSeconds());
 
 const weekday = ["Sun.", "Mon.", "Tue.", "Wed.", "Thu.", "Fri.", "Sat"];
 
-document.write(`${year}-${month}-${date}-${hour}:${minute}:${second} +900 ${weekday[day]}`)
+document.write(`${year}-${month}-${date}-${hour}:${minute}:${second} +900 ${weekday[day]}`);
   
 </script>
