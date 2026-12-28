@@ -43,6 +43,8 @@
     let stringCurrentDate = ' '+year+'-'+month+'-'+date+'-'+hours+':'+minutes+':'+second+' +0900 '+weekday[day] 
     
 (function () {
+
+})()
   document.write("タイトルとURLを書き出すつもり開始")
   
   let currentTab = browser.tabs.getCurrent()
@@ -50,16 +52,14 @@
   currentTab.then(function(tabInfo) {
     let tabTitle = tabInfo.title
     let tabUrl = tabInfo.url
-    let strMdTtlAUrl = '(' + tabTitle + ')[' + tabUrl + ']('
+    let strMdTtlAUrl = '(' + tabTitle + ')[' + tabUrl + ']( ' + stringCurrentDate + ' )'
 
+  alert(strMdTtlAUrl)
+    
   currentTab = 0
   tabTitle = 0
   tabUrl = 0
   strMdTtlAUrl = 0
-
-  alert(strMdTtlAUrl)
-
-})()
     
   </script>
 </body>
