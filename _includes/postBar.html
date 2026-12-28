@@ -3,11 +3,16 @@
     {% assign serial-post-bar = site.posts.size | minus: forloop.index0 %}
     
     <button type="button" class="post-bar-button">
+      
       <span class="post-bar-button__number">No. {{ serial-post-bar }}</span>
+      
       <h5 class="post-bar-button__title"><a href="{{ post.url }}">{{ post.title }}</a></h5>
+      
       <div class="post-bar-button__date">{{ post.date }}</div>
       {% comment %}<!-- {{ post.excerpt }} -->{% endcomment %}
-    </button>>
+      
+    </button>
+
   {% endfor %}
 </div>
 
@@ -24,7 +29,7 @@
 
 .post-bar-button {
   position: relative;
-  min-height: 75px;
+  min-height: minmax(1rem, 32px);
   padding: 2rem 1rem 2.25rem;
   display: grid;
   place-items: center;
