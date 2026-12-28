@@ -17,23 +17,10 @@
   {% include siteNav.html %}
   {% include bottomInfoFooter.html %}
   <script>
-    let numTest2 = 3
     const currentDate = new Date()
 
-    let year    = currentDate.getFullYear()
-    let month   = currentDate.getMonth() + 1
-    let date    = currentDate.getDate()
+    alert(currentDate)
 
-    let day     = currentDate.getDay()
-
-    let hours   = formatTime(currentDate.getHours())
-    let minutes = formatTime(currentDate.getMinutes())
-    let second  = formatTime(currentDate.getSeconds())
-
-    const weekday = ["Sun.", "Mon.", "Tue.", "Wed.", "Thu.", "Fri.", "Sat"]
-
-    alert(`${year}-${month}-${date}-${hour}:${minute}:${second} +900 ${weekday[day]}`)
-    
   </script>
 </body>
 </html>
