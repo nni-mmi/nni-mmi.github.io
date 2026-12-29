@@ -127,9 +127,11 @@ API使ったり何らかのRPA導入とか手段を限らなきゃ幾らで方�
 - 開いているウインドウの全タブのページタイトルとURLを取得するChrome拡張作った #JavaScript - Qiita(2020年02月27日 投稿日 2020年02月27日)
   <https://qiita.com/yukuduri/items/3f2159ab3cec95a1ba28>
 
-- 
+- tabs.get() - Mozilla | MDN(2026年10月20日)
+  <https://developer.mozilla.org/ja/docs/Mozilla/Add-ons/WebExtensions/API/tabs/get>
 
-- 
+- tabs.Tab - Mozilla | MDN(2026年10月6日)
+  <https://developer.mozilla.org/ja/docs/Mozilla/Add-ons/WebExtensions/API/tabs/Tab>
 
 - 
 
