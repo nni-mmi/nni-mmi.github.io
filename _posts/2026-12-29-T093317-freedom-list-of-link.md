@@ -24,10 +24,16 @@ categories:
 自作拡張機能をPC環境のブラウザに組み込めば先駆者殿の情報出来るっぽいけども  
 ブックマークをエクスポートしてローカルでスクリプト整形するとかとか
 API使ったり何らかのRPA導入とか手段を限らなきゃ幾らで方法はあるだろうけれど
-ちょっとそれは今選べないんでアンチパターンを地で行く手作業でやるっさ  
-各ページ
-そのうちいつか各ページの要約とかも添えるかも添えないかも  
+ちょっとそれは今選べないんでアンチパターンを地で行く手作業でやるっさ
+
+言うても他言語でも同じ様なことは知ってる事もあり必要部分しか読んでなかったりもする
+各ページを無欠に満遍なく熟読読了し完全記憶している訳でもなく摘み食いやし香具師🌴
+これからちゃんと読もうとか導入しようってことも多いし、一方で記録漏れサイトもある🙂‍↕️
+せやから読み返す様でもあるんじゃよチミィ
+じゃけんそのうちいつか各ページの要約とかも添えるかも添えないかも  
 それにしても先駆者殿方にはほんまマジで感謝なのじゃわい  
+
+何度かクラッシュしたりやりつつ読んだりで時間がかかる……君もやろう！
 
 #### CSS
 
@@ -101,6 +107,24 @@ API使ったり何らかのRPA導入とか手段を限らなきゃ幾らで方�
 - モダンフロント開発に必須の知識(ES2015~ES2025まとめ + 高階関数) #JavaScript - Qiita(2025年11月09日 投稿日 2022年02月07日)
   <https://qiita.com/c-shiraga/items/33812799e4dc17d89b44>
 
+- 【JavaScript 再入門】 オブジェクトの初期化と列挙編 #初心者 - Qiita(2019年07月15日 投稿日 2019年07月12日)
+  <https://qiita.com/ist-n-m/items/ba69576132d2351e4efb>
+
+- JavaScriptのwindowオブジェクトとdocumentオブジェクトについて(DOM操作、イベントリスナーなど) #JavaScript - Qiita(2023年04月01日 投稿日 2022年02月05日)
+  <https://qiita.com/Hashimoto-Noriaki/items/fa6da7b72069b9935ccc>
+
+- JavaScriptで非推奨になった「document.write()」の代替方法と、scriptからscriptを読み出す方法 | ウェブデコ（2022.03.02 20:45 2024.10.15 11:01）
+  <https://wdeco.jp/_/view/37>
+
+- 【初心者向け】JavaScript入門①「alert / document.write」 |『文系の人にもわかるプログラミング入門』より #オライリー本 - Qiita(2019年01月28日)
+  <https://qiita.com/YNanshin/items/236cb2d1839a34bb4534>
+
+- JavaScriptの「document.write」の正体＆「alert」などダイアログやブラウザー操作の基本：JavaScript標準ライブラリの使い方超入門（7）（1/5 ページ） - ＠IT(2018年03月20日 11時32分 更新 2016年11月08日 05時00分 公開)
+  <https://atmarkit.itmedia.co.jp/ait/articles/1609/01/news065.html>
+
+- document.write()を使わない方法 #JavaScript - Qiita(2020年09月18日 投稿日 2019年03月09日)
+  <https://qiita.com/michiko89/items/2db6faf4b8d121bf34a2>
+
 - 
 
 - 
@@ -132,6 +156,30 @@ API使ったり何らかのRPA導入とか手段を限らなきゃ幾らで方�
 
 - tabs.Tab - Mozilla | MDN(2026年10月6日)
   <https://developer.mozilla.org/ja/docs/Mozilla/Add-ons/WebExtensions/API/tabs/Tab>
+
+- 
+
+- 
+
+- 
+
+- 
+
+- 
+
+- 
+
+- 
+
+- 
+
+- 
+
+- 
+
+- 
+
+- 
 
 - 
 
