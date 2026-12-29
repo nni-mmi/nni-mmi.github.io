@@ -22,7 +22,10 @@ categories:
 これの自動化について調べたけど、結構色々調べて、ページから別ドメインの情報を  
 ブラウザ::タブ経由で取得とかは無理かかなり高度っぽいと知った  
 自作拡張機能をPC環境のブラウザに組み込めば先駆者殿の情報出来るっぽいけども  
+ブックマークをエクスポートしてローカルでスクリプト整形するとかとか
+API使ったり何らかのRPA導入とか手段を限らなきゃ幾らで方法はあるだろうけれど
 ちょっとそれは今選べないんでアンチパターンを地で行く手作業でやるっさ  
+各ページ
 そのうちいつか各ページの要約とかも添えるかも添えないかも  
 それにしても先駆者殿方にはほんまマジで感謝なのじゃわい  
 
@@ -58,6 +61,12 @@ categories:
 - CSS Grid Layout を極める！（基礎編） #CSS3 - Qiita  (2020年02月25日 投稿日 2017年04月13日)  
   <https://qiita.com/kura07/items/e633b35e33e43240d363>
 
+- CSSで画像に本のようなシャドウと光沢をつける(2020/12/10に公開)
+  <https://zenn.dev/team_zenn/articles/19cbfe9db2a638>
+
+- 【Glassmorphism】ガラス風のエフェクトをCSSで実装する方法 | WebDev Tech(2021年6月15日)
+  <https://web-dev.tech/front-end/css/glassmorphism/>
+
 #### HTML
 
 - 【HTML5入門】どのサイトでも使われている！ページ構造を作る7つのタグ - ジャム！ - フロントエンド専門Webメディア  (2019年06月11日投稿 2020年04月05日更新)   
@@ -84,20 +93,39 @@ categories:
 - htmlで変数を使ってリンクを貼るには | teratail(投稿2021/06/11 16:33 編集2021/06/11 17:51)
   <https://teratail.com/questions/343481>
 
-- CSSで画像に本のようなシャドウと光沢をつける(2020/12/10に公開)
-  <https://zenn.dev/team_zenn/articles/19cbfe9db2a638>
+- もう逃げない。HTMLのviewportをちゃんと理解する #HTML - Qiita(2018年10月01日 投稿日 2015年06月11日)
+  <https://qiita.com/ryounagaoka/items/045b2808a5ed43f96607>
 
-- 【Glassmorphism】ガラス風のエフェクトをCSSで実装する方法 | WebDev Tech(2021年6月15日)
-  <https://web-dev.tech/front-end/css/glassmorphism/>
+#### Javascript
+
+- モダンフロント開発に必須の知識(ES2015~ES2025まとめ + 高階関数) #JavaScript - Qiita(2025年11月09日 投稿日 2022年02月07日)
+  <https://qiita.com/c-shiraga/items/33812799e4dc17d89b44>
+
+- 
+
+- 
+
+- 
+
+- 
+
+- 
+
+
+
+#### URL取得
 
 - ページのタイトルとURLを取得するChrome拡張を作った。 #JavaScript - Qiita(2022年02月01日 投稿日 2019年03月16日)
   <https://qiita.com/a01sa01to/items/bd7b18b4ec3dc6c46b32>
 
-- 
+- [HTML5] 異なるオリジンのWebStorageの内容を取得する - ねこの足跡R(2021-12-26   2023-11-25)
+  <https://blog.katsubemakito.net/html5/webstorage-crossorigin>
 
-- 
+- 指定したURLからタイトルを取得 | 日経クロステック（xTECH）(2022.08.31)
+  <https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/081700142/081700003/>
 
-- 
+- 開いているウインドウの全タブのページタイトルとURLを取得するChrome拡張作った #JavaScript - Qiita(2020年02月27日 投稿日 2020年02月27日)
+  <https://qiita.com/yukuduri/items/3f2159ab3cec95a1ba28>
 
 - 
 
