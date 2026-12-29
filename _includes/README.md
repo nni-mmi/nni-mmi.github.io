@@ -1,8 +1,3 @@
----
-layout: myDefaultPageUseJekyll
-title:  "0000.2026-12-27-00 私を読まないで"
----
-
 # やぁ⚪︎⚪︎
 
 私は何者でもありません。
