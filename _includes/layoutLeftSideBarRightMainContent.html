@@ -1,7 +1,8 @@
   <div class="layout">
     <aside class="sidebar">
       <div class="profile">
-        <h2>{{ site.title }}</h2>
+        <img class="profile__icon" src="assets/images/IMG_2162.jpeg" alt="profile-icon" width=50% height=200% >
+        <h2 class="profile__title">{{ site.title }}</h2>
       </div>
       <div class="listOfLastedArticles">
         <h2>最新記事</h2>
@@ -64,8 +65,34 @@
   background-color: #222222;
   border: 1px solid #837969;
   border-radius: 12px;
+  position: relative;
+  display: grid;
+  justify-items: center;
+  padding-bottom: 2rem;
 }
 
+.profile__icon{
+  display: block;
+  width: 7rem;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 50%;
+}
+  
+.profile__title{
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  max-width: 90%;
+  margin: 0;
+  padding: 0.35em 0.8em;
+  border-radius: 999px;
+  background: #1a1a1a;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+  
 .listOfLastedArticles{
   {% comment %}/*display: block;*/{% endcomment %};
   min-height: 0;
