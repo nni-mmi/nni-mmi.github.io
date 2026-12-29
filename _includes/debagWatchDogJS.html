@@ -1,0 +1,34 @@
+<details id="debug-panel" open>
+  <summary>JavaScript Debug</summary>
+  <pre id="debug-output">監視開始!! ページを再読み込みしてくんろ</pre>
+</details>
+
+<script>
+(() => {
+  const output = document.getElementById("debug-output");
+
+  function show(message) {
+    output.textContent += "\n" + message;
+  }
+
+  window.addEventListener("error", (event) => {
+    if (event instanceof ErrorEvent) {
+      show(
+        `JS error: ${event.message}\n` +
+        `File: ${event.filename}\n` +
+        `Line: ${event.lineno}, column: ${event.colno}`
+      );
+    } else {
+      const target = event.target;
+      show(
+        `Resource error: ${target?.tagName || "unknown"} ` +
+        `${target?.src || target?.href || ""}`
+      );
+    }
+  }, true);
+
+  window.addEventListener("unhandledrejection", (event) => {
+    show(`Unhandled Promise rejection: ${String(event.reason)}`);
+  });
+})();
+</script>
