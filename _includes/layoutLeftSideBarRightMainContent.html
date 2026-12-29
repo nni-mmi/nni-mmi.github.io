@@ -1,7 +1,7 @@
   <div class="layout">
     <aside class="sidebar">
       <div class="profile">
-        <h2>{{ site.title }}</h2>
+        <h2 class="profile__site-title">{{ site.title }}</h2>
       </div>
       <div class="listOfLastedArticles">
         <h2>最新記事</h2>
@@ -35,7 +35,6 @@
   max-width: 1100px;
   margin: 1rem auto;
   padding: 0 0.75rem;
-  background: url("assets/images/IMG_2162.jpeg");
   background-color: #242526;
 }
 
@@ -65,8 +64,24 @@
   background-color: #222222;
   border: 1px solid #837969;
   border-radius: 12px;
+  position: relative;
+  background: url("assets/images/IMG_2162.jpeg");
 }
 
+.profile::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.profile__site-title{
+  
+}
+  
 .listOfLastedArticles{
   {% comment %}/*display: block;*/{% endcomment %};
   min-height: 0;
