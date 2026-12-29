@@ -19,6 +19,13 @@ categories:
   - フロントエンド
 ---
 
+これの自動化について調べたけど、結構色々調べて、ページから別ドメインの情報を  
+ブラウザ::タブ経由で取得とかは無理かかなり高度っぽいと知った  
+自作拡張機能をPC環境のブラウザに組み込めば先駆者殿の情報出来るっぽいけども  
+ちょっとそれは今選べないんでアンチパターンを地で行く手作業でやるっさ  
+そのうちいつか各ページの要約とかも添えるかも添えないかも  
+それにしても先駆者殿方にはほんまマジで感謝なのじゃわい  
+
 #### CSS
 
 - CSSでHTML要素からオーバーフロー（はみ出て）してまう文字列を改行して折り返す | カナメグローバルホールディングス  
@@ -51,27 +58,40 @@ categories:
 - CSS Grid Layout を極める！（基礎編） #CSS3 - Qiita  (2020年02月25日 投稿日 2017年04月13日)  
   <https://qiita.com/kura07/items/e633b35e33e43240d363>
 
-- 
+#### HTML
 
-- 
+- 【HTML5入門】どのサイトでも使われている！ページ構造を作る7つのタグ - ジャム！ - フロントエンド専門Webメディア  (2019年06月11日投稿 2020年04月05日更新)   
+  <https://jam25.jp/html/html-lesson-06/>
 
-- 
+- 【HTML5】Sectionタグの正しい使い方を解説！ - ジャム！ - フロントエンド専門Webメディア(2020年04月04日投稿 2020年04月04日更新)  
+  <https://jam25.jp/html/how-to-sectioningtag/>
 
-- 
+- 【HTMLの基本】class属性の使い方を理解しよう！id属性との違いとは？ | ポテパンスタイル(2020.02.24)
+  <https://style.potepan.com/articles/20061.html>
 
-- 
+- class グローバル属性 - HTML | MDN(2026年10月25日)
+  <https://developer.mozilla.org/ja/docs/Web/HTML/Reference/Global_attributes/class>
 
-- 
+- HTMLを使ってテキストを左・右・中央寄せする簡単な方法 | CodeCampus(更新日: 2019年02月14日公開日: 2019年02月11日)
+  <https://blog.codecamp.jp/programming-html-text-align>
 
-- 
+- 【html/CSS】横幅(width)を画面いっぱいにする方法(2022年05月13日)
+  <https://csshtml.work/width100vw/>
 
-- 
+- HTMLのボタンでリンクを作成する方法とは？【初心者向け】 | ポテパンスタイル(2022.07.14)
+  <https://style.potepan.com/articles/22374.html>
 
-- 
+- htmlで変数を使ってリンクを貼るには | teratail(投稿2021/06/11 16:33 編集2021/06/11 17:51)
+  <https://teratail.com/questions/343481>
 
-- 
+- CSSで画像に本のようなシャドウと光沢をつける(2020/12/10に公開)
+  <https://zenn.dev/team_zenn/articles/19cbfe9db2a638>
 
-- 
+- 【Glassmorphism】ガラス風のエフェクトをCSSで実装する方法 | WebDev Tech(2021年6月15日)
+  <https://web-dev.tech/front-end/css/glassmorphism/>
+
+- ページのタイトルとURLを取得するChrome拡張を作った。 #JavaScript - Qiita(2022年02月01日 投稿日 2019年03月16日)
+  <https://qiita.com/a01sa01to/items/bd7b18b4ec3dc6c46b32>
 
 - 
 
