@@ -5,8 +5,8 @@
 <style>
   #area {
     position: relative;
-    height: 1vh;
-    background: #001100;
+    height: 100vh;
+    background: #237889;
   }
 
   #box {
@@ -15,25 +15,29 @@
     top: 40px;
     width: 70px;
     height: 70px;
-    background: #49c1de;
+    background: #56789F;
+    box-shadow: 0 8px 8px -4px rgba(0,0,0,0.5);
+    border-radius: 1%
     touch-action: none;
   }
 </style>
 
 <script>
+  const area = document.querySelector("#area");
   const box = document.querySelector("#box");
   let dx, dy;
 
   box.onpointerdown = (e) => {
     box.setPointerCapture(e.pointerId);
-    const r = box.getBoundingClientRect();
-    dx = e.clientX - r.left;
-    dy = e.clientY - r.top;
+    const boxRect = box.getBoundingClientRect();
+    dx = e.clientX - boxRect.left;
+    dy = e.clientY - boxRect.top;
   };
 
   box.onpointermove = (e) => {
     if (!box.hasPointerCapture(e.pointerId)) return;
-    box.style.left = `${e.clientX - dx}px`;
-    box.style.top = `${e.clientY - dy}px`;
+    const areaRect = area.getBoundingClientRect();
+    box.style.left = `${e.clientX - areaRect.left - dx}px`;
+    box.style.top = `${e.clientY - areaRect.top - dy}px`;
   };
 </script>
