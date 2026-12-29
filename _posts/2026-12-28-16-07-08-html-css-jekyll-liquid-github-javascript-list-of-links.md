@@ -5,23 +5,28 @@ date: 2026-12-28 16:07:08 +0900
 updated: 
   - date: 2026-12-28 17:24:15 +0900
     note: tag修正
+  - date: 2026-12-28/22:45:43 +0900
+    note: 文末編集履歴を参照
   - date: 2026-12-28 23:13:55
     note: リンク集化
   - date: 2026-12-28 23:15:30
     note: ディスクリプション部分の文の加筆修正
   - date: 2026-12-28 23:21:34
     note: 名前の変更
+  - date: 2026-12-29 18:39:58 +0900
+    note: タグやアプデやカテゴリ等の内容外の編集
 article_id: 7
 published: true
 tags:
-  - html
-  - css
-  - jekyll
-  - liquid
-  - github
-  - javascript
+  - HTML
+  - CSS
+  - Jekyll
+  - Liquid
+  - GitHub
+  - Javascript
+  - 参考リンク集
 categories:
-  - webPrograming
+  - Web
 ---
   
 たい焼きはたこ焼きは型があるから簡単に一度に沢山作っても楽チン  
