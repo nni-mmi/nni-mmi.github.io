@@ -11,7 +11,7 @@ article_id: 2
 published: true
 tags:
   - HTML
-  - Memo
+  - メモ
 categories:
   - WEB
 ---
