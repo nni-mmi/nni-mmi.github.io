@@ -7,7 +7,7 @@
         <h2>最新記事</h2>
         <ul>
           {% for post in site.posts limit:10 %}
-            <li>
+            <li listOfLastedArticles__list>
               <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
             </li>
           {% endfor %}
@@ -70,7 +70,7 @@
   {% comment %}/*display: block;*/{% endcomment %};
   min-height: 0;
   font-size: 0.75rem;
-  padding: clamp(0.5rem, 2vh, 1rem);
+  padding: clamp(0.5rem, 1vh, 1rem);
   margin: 1rem 0.5rem;
   color: #E5E3E4;
   background-color: #222222;
@@ -79,6 +79,10 @@
   overflow-wrap: anywhere;
 }
 
+/*.listOfLastedArticles__list{
+  padding: clamp(0.5rem, 0.5vh, 1rem);
+}*/
+  
 .listOfPostsByTagAreaOnSideBar{
   min-height: 0;
   padding: clamp(0.5rem, 2vh, 1.25rem);
