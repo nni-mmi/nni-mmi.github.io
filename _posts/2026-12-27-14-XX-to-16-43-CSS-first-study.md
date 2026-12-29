@@ -11,7 +11,7 @@ article_id: 3
 published: true
 tags:
   - CSS
-  - メモも
+  - メモ
 categories:
   - WEB
 ---      
