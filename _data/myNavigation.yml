@@ -1,16 +1,16 @@
-- name: 家
+- name: 🏠
   link: /
-- name: 無
+- name: ◻️
   link: /myAbout.html
-- name: 履
+- name: 📚
   link: /myBlog.html
-- name: 試
+- name: 🔼
   link: /myTry.html
-- name: 動
+- name: 🛠️
   link: /myScript.html
-- name: 由
+- name: 🎈
   link: /myFree.html
-- name: 描
+- name: 🎨
   link: /myDrow.html
-- name: 遊
+- name: 🎮
   link: /myPlay.html
