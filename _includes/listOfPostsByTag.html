@@ -3,7 +3,7 @@
     <h2 class="list-of-posts-by-tag__tag-name">{{ tag[0] }}</h2>
     <ul class="list-of-posts-by-tag__list-struct">
       {% for post in tag[1] %}
-        <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+        <li><a class="list-of-posts-by-tag__a-link" href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
       {% endfor %}
     </ul>
   {% endfor %}
@@ -22,6 +22,10 @@
 .list-of-posts-by-tag__list-struct{
   font-size : 0.8rem;
   padding : 0.75rem;
+}
+
+.list-of-posts-by-tag__a-link{
+  padding : 0.1rem;
 }
 
 </style>
