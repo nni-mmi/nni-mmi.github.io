@@ -1,16 +1,16 @@
-- name:  家　ほをむ
+- name: 家
   link: /
-- name:  無　のおん
+- name: 無
   link: /myAbout.html
-- name:  履　ぶろぐ
+- name: 履
   link: /myBlog.html
-- name:  試　とらい
+- name: 試
   link: /myTry.html
-- name:  動　むうぶ
+- name: 動
   link: /myScript.html
-- name: 　由　ふりい
+- name: 由
   link: /myFree.html
-- name: 　描　どろう
+- name: 描
   link: /myDrow.html
-- name: 　遊　ぷれい
+- name: 遊
   link: /myPlay.html
