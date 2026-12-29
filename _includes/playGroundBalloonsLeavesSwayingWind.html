@@ -1,0 +1,135 @@
+<div id="sky">
+  <div class="cloud c1"></div>
+  <div class="cloud c2"></div>
+</div>
+
+<style>
+  #sky {
+    position: relative;
+    height: 480px;
+    overflow: hidden;
+    touch-action: none;
+    background: linear-gradient(#63b8ff, #d9f3ff 75%, #fff);
+  }
+
+  .cloud {
+    position: absolute;
+    top: 65px;
+    width: 100px;
+    height: 28px;
+    border-radius: 30px;
+    background: white;
+    box-shadow: 25px -13px white, 55px 0 white;
+    animation: cloud 30s linear infinite;
+  }
+
+  .c1 { top: 70px; }
+  .c2 { top: 150px; animation-delay: -15s; transform: scale(.7); }
+
+  @keyframes cloud {
+    from { left: -180px; }
+    to   { left: 100%; }
+  }
+
+  .balloon {
+    position: absolute;
+    width: 27px;
+    height: 35px;
+    border-radius: 50% 50% 46% 46%;
+    background: linear-gradient(120deg, #ffffffaa, transparent 48%), var(--color);
+    box-shadow: inset -3px -4px 5px #0003;
+  }
+
+  .string {
+    position: absolute;
+    left: 13px;
+    top: 34px;
+    height: 34px;
+    border-left: 1px solid #fff;
+  }
+
+  .leaf {
+    position: absolute;
+    color: #568a37;
+    pointer-events: none;
+    animation: leaf 1s ease-out forwards;
+  }
+
+  @keyframes leaf {
+    to { transform: translate(var(--wind), -70px) rotate(200deg); opacity: 0; }
+  }
+</style>
+
+<script>
+(() => {
+  const sky = document.querySelector("#sky");
+  const colors = ["red", "green", "blue", "gold", "cyan",
+                  "pink", "saddlebrown", "white", "orange", "purple"];
+  const balloons = [];
+  let wind = 0, lastX = null, leafTime = 0;
+
+  function reset(b, startAtBottom = true) {
+    b.x = Math.random() * sky.clientWidth;
+    b.y = startAtBottom ? sky.clientHeight + Math.random() * 160
+                        : Math.random() * sky.clientHeight;
+    b.vx = 0;
+  }
+
+  for (let i = 0; i < 20; i++) {
+    const el = document.createElement("div");
+    el.className = "balloon";
+    el.style.setProperty("--color", colors[i % colors.length]);
+    el.innerHTML = '<i class="string"></i>';
+    sky.append(el);
+
+    const b = { el, x: 0, y: 0, vx: 0, speed: 0.4 + Math.random() * 0.7 };
+    reset(b, false);
+    balloons.push(b);
+  }
+
+  sky.addEventListener("pointerdown", e => {
+    sky.setPointerCapture(e.pointerId);
+    lastX = e.clientX;
+  });
+
+  sky.addEventListener("pointermove", e => {
+    if (lastX !== null) wind = Math.max(-3, Math.min(3, (e.clientX - lastX) * 0.25));
+    lastX = e.clientX;
+
+    const now = Date.now();
+    if (now - leafTime > 120) {
+      leafTime = now;
+      const r = sky.getBoundingClientRect();
+      const leaf = document.createElement("span");
+      leaf.className = "leaf";
+      leaf.textContent = "🍃";
+      leaf.style.left = `${e.clientX - r.left}px`;
+      leaf.style.top = `${e.clientY - r.top}px`;
+      leaf.style.setProperty("--wind", `${wind * 25}px`);
+      sky.append(leaf);
+      leaf.onanimationend = () => leaf.remove();
+    }
+  });
+
+  sky.addEventListener("pointerup", () => lastX = null);
+  sky.addEventListener("pointercancel", () => lastX = null);
+
+  function animate() {
+    const w = sky.clientWidth, h = sky.clientHeight;
+    for (const b of balloons) {
+      b.vx = b.vx * 0.98 + wind * 0.015;
+      b.x += b.vx;
+      b.y -= b.speed;
+
+      if (b.x < -30) b.x = w + 30;
+      if (b.x > w + 30) b.x = -30;
+      if (b.y < -80) reset(b);
+
+      b.el.style.transform = `translate(${b.x}px, ${b.y}px)`;
+    }
+    wind *= 0.94;
+    requestAnimationFrame(animate);
+  }
+  animate();
+})();
+</script>
