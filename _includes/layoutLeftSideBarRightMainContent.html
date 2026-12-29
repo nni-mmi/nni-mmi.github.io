@@ -39,9 +39,9 @@
 }
 
 .sidebar {
-  {% comment %}/*display: grid;
+  /*{% comment %}*//*display: grid;
   grid-template-rows: repeat(auto-fit, minmax(110px, 1fr));
-  gap: 1rem;*/{% endcomment %};
+  gap: 1rem;*//*{% endcomment %};*/
   min-width: 0;
   padding: clamp(0.5rem, 2vw, 1.25rem);
   color: #E5E3E4;
@@ -49,31 +49,30 @@
   border: 1px solid #837969;
   border-radius: 12px;
 }
-
   
 /*  {% comment %}*//*
 *//*{% endcomment %};*/
    
 /*{% comment %}{% endcomment %};*/
 
-/*#1a1a1a*/
+/*{% comment %}*//*#1a1a1a*//*{% endcomment %}*/
   
 .profile{
-  {% comment %}/*display: block;*/{% endcomment %};
+  /*{% comment %}*//*display: block;*//*{% endcomment %};*/
   min-height: 0;
   padding: clamp(0.5rem, 2vh, 1.25rem);
   margin: 1rem 0.5rem;
   color: #E5E3E4;
-  /*background-color: #222222;*/
+  /*{% comment %}*//*background-color: #222222;*//*{% endcomment %}*/
   border: 1px solid #837969;
   border-radius: 12px;
-  /*position: relative;*/
+  /*{% comment %}*//*position: relative;*//*{% endcomment %}*/
   background: url("assets/images/IMG_2162.jpeg");
 }
 
 .profile::before {
   content: '';
-  /*position: absolute;*/
+  /*{% comment %}*//*position: absolute;*//*{% endcomment %}*/
   top: 0;
   right: 0;
   bottom: 0;
@@ -93,7 +92,7 @@
 }
   
 .listOfLastedArticles{
-  {% comment %}/*display: block;*/{% endcomment %};
+  /*{% comment %}*//*display: block;*//*{% endcomment %}*/
   min-height: 0;
   font-size: 0.75rem;
   padding: clamp(0.5rem, 0.1vh, 1rem);
@@ -105,9 +104,9 @@
   overflow-wrap: anywhere;
 }
 
-/*.listOfLastedArticles__list{
+/*{% comment %}*//*.listOfLastedArticles__list{
   padding: clamp(0.5rem, 0.5vh, 1rem);
-}*/
+}*//*{% endcomment %}*/
   
 .listOfPostsByTagAreaOnSideBar{
   min-height: 0;
