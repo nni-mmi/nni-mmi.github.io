@@ -2,13 +2,17 @@
 layout: myDefaultPageUseJekyll
 title: "新着記事自動更新サイドバー"
 date: 2026-12-27 16:47:30 +0900
-updated: 2026-12-28 17:05:48 +0900
+updated: 
+  - date : 2026-12-28 17:05:48 +0900
+    note : タグ等の内容外の編集だったかと
+  - date : 2026-12-29 18:31:41 +0900
+    note : タグやアプデやカテゴリ等の内容外の編集
 article_id: 4
 published: true
 tags:
-  - zakki
+  - ZAA-KKI
 categories:
-  - zakki
+  - ZAA-KKI
 ---
 
 # 新着記事自動更新サイドバーを作りたかっただけなのに......
