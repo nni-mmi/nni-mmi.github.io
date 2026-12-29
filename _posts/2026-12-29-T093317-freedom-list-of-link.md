@@ -7,6 +7,8 @@ updated:
     note: 初版仮保存時を初回更新時としま
   - date: 2026-12-29 11:02:39 +0900
     note: とりあえずひと段落ぐらい貼った
+  - date: 2026-12-29 18:41:28 +0900
+    note: タグやアプデやカテゴリ等の内容外の編集
 article_id: 8
 published: true
 tags:
@@ -16,9 +18,9 @@ tags:
   - Liquid
   - Github
   - Javascript
+  - 参考リンク集
 categories:
-  - ウェブプログラミング
-  - フロントエンド
+  - WEB
 ---
 
 これの自動化について調べたけど、結構色々調べて、ページから別ドメインの情報を  
