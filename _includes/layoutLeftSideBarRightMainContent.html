@@ -52,6 +52,7 @@
 
 {% comment %}/**/{% endcomment %};
 
+  
 .profile{
   display: grid;
   grid-template-columns: 7rem 1fr;
@@ -86,7 +87,24 @@
   background: 1a1a1a;
   overflow-wrap: anywhere;
 }
-  
+
+@media (max-width: 40rem) {
+  .page {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .sidebar {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    gap: 0.75rem;
+  }
+
+  .profile__title {
+    min-width: 0;
+  }
+}
+ 
 .listOfLastedArticles{
   min-height: 0;
   font-size: 0.75rem;
