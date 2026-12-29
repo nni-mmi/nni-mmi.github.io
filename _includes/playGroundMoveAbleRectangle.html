@@ -1,74 +1,157 @@
-<div id="tabletop-area">
-  <div id="moveable-tile"></div>
-</div>
+<canvas id="playground-for-moveable-box" aria-label="しかくくしかっくしかくくく"></canvas>
 
 <style>
-  
-  #tabletop-area {
-    position: relative;
-    height: 320px;
-    overflow: hidden;
-    background-color: #126b49;
-    background-image:
-      repeating-linear-gradient(
-        0deg, transparent 0 3px, rgb(255 255 255 / 3%) 3px 4px
-      ),
-      repeating-linear-gradient(
-        90deg, transparent 0 4px, rgb(0 0 0 / 3%) 4px 5px
-      ),
-      radial-gradient(ellipse at center, #299669, #176e4e 72%, #0d573c);
-  }
-
-  #moveable-tile {
-    position: absolute;
-    left: 40px;
-    top: 40px;
-    width: 68px;
-    height: 88px;
-    border: 1px solid #d5d2be;
-    border-radius: 9px;
-    background: linear-gradient(135deg, #fffef1, #e8e5d2);
-    box-shadow:
-      inset 0 2px 3px white,
-      inset 0 -3px 5px #b8b5a5,
-      0 4px 8px rgb(0 0 0 / 35%);
+  #playground-for-moveable-box {
+    display: block;
+    width: 100%;
+    height: 360px;
+    border-radius: 12px;
+    background: background: repeating-linear-gradient( 103deg, #28999, #d39999 );
     touch-action: none;
-    user-select: none;
+    cursor: grab;
   }
-
-  #moveable-tile::before {
-    content: "";
-    position: absolute;
-    inset: 1px;
-    border-radius: inherit;
-    background: linear-gradient(
-      165deg,
-      rgb(255 255 255 / 75%),
-      rgb(255 255 255 / 18%) 24%,
-      transparent 52%
-    );
-    pointer-events: none;
+  
+  #playground-for-moveable-box:active {
+    cursor: grabbing;
   }
-
 </style>
 
 <script>
-  const tabletop_area = document.querySelector("#tabletop-area");
-  const moveable_tile = document.querySelector("#moveable-tile");
-  let dx, dy;
-
-  moveable_tile.onpointerdown = (e) => {
-    moveable_tile.setPointerCapture(e.pointerId);
-    const r = moveable_tile.getBoundingClientRect();
-    dx = e.clientX - r.left;
-    dy = e.clientY - r.top;
+  const canvas = document.querySelector("#playground-for-moveable-box");
+  const ctx = canvas.getContext("2d");
+  
+  const box = {
+    x: 60,
+    y: 60,
+    width: 90,
+    height: 70,
+    vx: 0,
+    vy: 0
   };
 
-  moveable_tile.onpointermove = (e) => {
-    if (!moveable_tile.hasPointerCapture(e.pointerId)) return;
-    const r = tabletop_area.getBoundingClientRect();
-    moveable_tile.style.left = `${e.clientX - r.left - dx}px`;
-    moveable_tile.style.top = `${e.clientY - r.top - dy}px`;
-  };
+  let dragging = false;
+  let pointerId = null;
+  let grabOffsetX = 0;
+  let grabOffsetY = 0;
+  let lastX = 0;
+  let lastY = 0;
+  let lastTime = 0;
+  
+  const friction = 0.985;
+  const bounce = 0.75;
+  
+  function resizeCanvas() {
+    const rect = canvas.getBoundingClientRect();
+    const dpr = window.devicePixelRatio || 1;
+    
+    canvas.width = Math.round(rect.width * dpr);
+    canvas.height = Math.round(rect.height * dpr);
+    
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    
+    box.x = Math.min(box.x, rect.width - box.width);
+    box.y = Math.min(box.y, rect.height - box.height);
+  }
+  
+  new ResizeObserver(resizeCanvas).observe(canvas);
+  resizeCanvas();
+  
+  canvas.addEventListener("pointerdown", (event) => {
+    const rect = canvas.getBoundingClientRect();
+    const x = event.clientX - rect.left;
+    const y = event.clientY - rect.top;
+    
+    const insideBox =
+      x >= box.x &&
+      x <= box.x + box.width &&
+      y >= box.y &&
+      y <= box.y + box.height;
+    
+    if (!insideBox) return;
+    
+    dragging = true;
+    pointerId = event.pointerId;
+    canvas.setPointerCapture(pointerId);
+    
+    grabOffsetX = x - box.x;
+    grabOffsetY = y - box.y;
+    lastX = x;
+    lastY = y;
+    lastTime = performance.now();
+    
+    box.vx = 0;
+    box.vy = 0;
+  });
+  
+  canvas.addEventListener("pointermove", (event) => {
+    if (!dragging || event.pointerId !== pointerId) return;
+    
+    const rect = canvas.getBoundingClientRect();
+    const x = event.clientX - rect.left;
+    const y = event.clientY - rect.top;
+    const now = performance.now();
+    const elapsed = Math.max((now - lastTime) / 1000, 0.001);
+    
+    box.x = x - grabOffsetX;
+    box.y = y - grabOffsetY;
+    
+    box.vx = (x - lastX) / elapsed;
+    box.vy = (y - lastY) / elapsed;
+    
+    lastX = x;
+    lastY = y;
+    lastTime = now;
+  });
+
+  function releasePointer(event) {
+    if (!dragging || event.pointerId !== pointerId) return;
+    dragging = false;
+    pointerId = null;
+  }
+  
+  canvas.addEventListener("pointerup", releasePointer);
+  canvas.addEventListener("pointercancel", releasePointer);
+  
+  function draw() {
+    const rect = canvas.getBoundingClientRect();
+    const width = rect.width;
+    const height = rect.height;
+    
+    ctx.clearRect(0, 0, width, height);
+    
+    if (!dragging) {
+      box.x += box.vx / 60;
+      box.y += box.vy / 60;
+      
+      box.vx *= friction;
+      box.vy *= friction;
+      
+      if (box.x < 0) {
+        box.x = 0;
+        box.vx = Math.abs(box.vx) * bounce;
+      } else if (box.x + box.width > width) {
+        box.x = width - box.width;
+        box.vx = -Math.abs(box.vx) * bounce;
+      }
+      
+      if (box.y < 0) {
+        box.y = 0;
+        box.vy = Math.abs(box.vy) * bounce;
+      } else if (box.y + box.height > height) {
+        box.y = height - box.height;
+        box.vy = -Math.abs(box.vy) * bounce;
+      }
+    }
+    
+    ctx.fillStyle = "#53c5fe";
+    ctx.beginPath();
+    ctx.roundRect(box.x, box.y, box.width, box.height, 12);
+    ctx.fill();
+    
+    requestAnimationFrame(draw);
+  }
+  
+  draw();
+  
 </script>
 
