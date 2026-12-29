@@ -10,7 +10,7 @@
   link: /myScript.html
 - name: 🎈 自由 🆓
   link: /myFree.html
-- name: 🎨 描く 📝
+- name: 🎨 描く 🖼️
   link: /myDraw.html
 - name: 🎮 遊ぶ 🕹️
   link: /myPlay.html
@@ -18,3 +18,5 @@
   link: /myMahjong.html
 - name: 🌊 凪ぐ 🏝️
   link: /myWater.html
+- name: 🖋️ 記す 📝
+  link: /myMemo.html
