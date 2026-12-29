@@ -1,0 +1,38 @@
+<div id="area">
+  <div id="box"></div>
+</div>
+
+<style>
+  #area {
+    height: 300px;
+    background: #223344;
+  }
+
+  #box {
+    position: absolute;
+    left: 40px;
+    top: 40px;
+    width: 70px;
+    height: 70px;
+    background: royalblue;
+    touch-action: none;
+  }
+</style>
+
+<script>
+  const box = document.querySelector("#box");
+  let dx, dy;
+
+  box.onpointerdown = (e) => {
+    box.setPointerCapture(e.pointerId);
+    const r = box.getBoundingClientRect();
+    dx = e.clientX - r.left;
+    dy = e.clientY - r.top;
+  };
+
+  box.onpointermove = (e) => {
+    if (!box.hasPointerCapture(e.pointerId)) return;
+    box.style.left = `${e.clientX - dx}px`;
+    box.style.top = `${e.clientY - dy}px`;
+  };
+</script>
