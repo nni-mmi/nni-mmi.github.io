@@ -53,22 +53,22 @@
 </style>
 
 <script>
-  const tabletop-area = document.querySelector("#tabletop-area");
-  const moveable-tile = document.querySelector("#moveable-tile");
+  const tabletop_area = document.querySelector("#tabletop-area");
+  const moveable_tile = document.querySelector("#moveable-tile");
   let dx, dy;
 
-  moveable-tile.onpointerdown = (e) => {
-    moveable-tile.setPointerCapture(e.pointerId);
-    const r = moveable-tile.getBoundingClientRect();
+  moveable_tile.onpointerdown = (e) => {
+    moveable_tile.setPointerCapture(e.pointerId);
+    const r = moveable_tile.getBoundingClientRect();
     dx = e.clientX - r.left;
     dy = e.clientY - r.top;
   };
 
-  moveable-tile.onpointermove = (e) => {
-    if (!moveable-tile.hasPointerCapture(e.pointerId)) return;
-    const r = tabletop-area.getBoundingClientRect();
-    moveable-tile.style.left = `${e.clientX - r.left - dx}px`;
-    moveable-tile.style.top = `${e.clientY - r.top - dy}px`;
+  moveable_tile.onpointermove = (e) => {
+    if (!moveable_tile.hasPointerCapture(e.pointerId)) return;
+    const r = tabletop_area.getBoundingClientRect();
+    moveable_tile.style.left = `${e.clientX - r.left - dx}px`;
+    moveable_tile.style.top = `${e.clientY - r.top - dy}px`;
   };
 </script>
 
