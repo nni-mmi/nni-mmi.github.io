@@ -3,13 +3,18 @@ layout: myDefaultPageUseJekyll
 title: "HTMLに再初学（ムジュンの仮面）"
 date: 2026-12-27 02:30:30 +0900
 updated: 2026-12-28 17:13:43 +0900
+  - date : 2026-12-28 17:13:43 +0900
+    note : タグなどの内容外の編集だったかと
+  - date : 2026-12-29 18:26:01 +0900
+    note : タグやアプデやカテゴリ等の内容外の編集
+
 article_id: 2
 published: true
 tags:
-  - html
-  - memo
+  - HTML
+  - Memo
 categories:
-  - webPrograming
+  - WEB
 ---
 
 # HTMLについて
