@@ -1,0 +1,43 @@
+<canvas id="paint-canvs" width="500" height="300"></canvas>
+
+<style>
+  #paint-canvs {
+    display: block;
+    width: min(100%, 500px);
+    height: auto;
+    border: 1px solid #888;
+    touch-action: none;
+  }
+</style>
+
+<script>
+  const canvas = document.querySelector("#paint-canvs");
+  const ctx = canvas.getContext("2d");
+  let drawing = false;
+  
+  function point(e) {
+    const r = canvas.getBoundingClientRect();
+    return {
+      x: (e.clientX - r.left) * canvas.width / r.width,
+      y: (e.clientY - r.top) * canvas.height / r.height
+    };
+  }
+  
+  canvas.addEventListener("pointerdown", (e) => {
+    drawing = true;
+    canvas.setPointerCapture(e.pointerId);
+    const p = point(e);
+    ctx.beginPath();
+    ctx.moveTo(p.x, p.y);
+  });
+  
+  canvas.addEventListener("pointermove", (e) => {
+    if (!drawing) return;
+    const p = point(e);
+    ctx.lineTo(p.x, p.y);
+    ctx.stroke();
+  });
+  
+  canvas.addEventListener("pointerup", () => drawing = false);
+  canvas.addEventListener("pointercancel", () => drawing = false);
+</script>
