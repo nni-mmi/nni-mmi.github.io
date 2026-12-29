@@ -12,7 +12,8 @@ title: NNI-MMI-MINI-NII-KKI
     <img src="{{ '/assets/images/IMG_2162.jpeg' | relative_url }}" alt="profile-icon" width=50% height=50%></img>
   </div>
   <div class="homeContentString">
-    <iframe src="https://nni-mmi.github.io/soukosouko/README.md"></iframe>
+    {% capture readme %}{% include_relative soukosouko/README.md %}{% endcapture %}
+    {{ readme | markdownify }}
   </div>
 </div>
 
