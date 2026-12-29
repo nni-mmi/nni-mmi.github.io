@@ -1,15 +1,19 @@
 ---      
-layout:    myDefaultPageUseJekyll      
-title:    "CSS初学個人的メモ"      
+layout: myDefaultPageUseJekyll      
+title: "CSS初学個人的メモ"      
 date: 2026-12-27 14:30:30 +0900
-updated: 2026-12-28 17:07:31 +0900
+updated: 
+  - date : 2026-12-28 17:07:31 +0900
+    note : 文末編集履歴に書いたこと
+  - date : 2026-12-29 18:29:18 +0900
+    note : タグやアプデやカテゴリ等の内容外の編集
 article_id: 3
 published: true
 tags:
-  - css
-  - memo
+  - CSS
+  - メモも
 categories:
-  - webPrograming
+  - WEB
 ---      
       
 #    CSS初学個人的なメモ      
