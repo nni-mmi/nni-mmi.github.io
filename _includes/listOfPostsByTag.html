@@ -1,8 +1,16 @@
-{% for tag in site.tags %}
-  <h2>{{ tag[0] }}</h2>
-  <ul>
-    {% for post in tag[1] %}
-      <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
-    {% endfor %}
-  </ul>
-{% endfor %}
+<div class="list-of-posts-by-tag>
+  {% for tag in site.tags %}
+    <h2>{{ tag[0] }}</h2>
+    <ul>
+      {% for post in tag[1] %}
+        <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+      {% endfor %}
+    </ul>
+  {% endfor %}
+</div>
+
+<style>
+.list-of-posts-by-tag{
+  padding : 0.1rem;
+}
+</style>
