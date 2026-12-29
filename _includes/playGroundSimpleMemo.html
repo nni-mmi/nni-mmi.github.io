@@ -1,13 +1,21 @@
-<title>メモ帳</title>
-
-<textarea id="memo" rows="12" cols="50" placeholder="メモを入力"></textarea>
+<label for="memo">メモ</label><br>
+<textarea id="memo" rows="8" cols="40" placeholder="ここに入力"></textarea>
+<br>
+<button id="copy" type="button">コピー</button>
+<span id="status" aria-live="polite"></span>
 
 <script>
   const memo = document.querySelector("#memo");
-  const key = "simple-memo";
-  
-  memo.value = localStorage.getItem(key) || "";
-  memo.addEventListener("input", () => {
-    localStorage.setItem(key, memo.value);
+  const status = document.querySelector("#status");
+    
+  document.querySelector("#copy").addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(memo.value);
+    } status.textContent = "コピーしました";
+    } catch {
+      status.textContent = "コピーできませんでした。範囲選択して手動でコピーしてください。";
+      memo.focus();
+      memo.select();
+    }
   });
 </script>
