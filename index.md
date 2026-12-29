@@ -9,7 +9,7 @@ title: NNI-MMI-MINI-NII-KKI
 
 <div class="homeContentGridBox">
   <div class="homeContentIconImg">
-    <img src="{{ '/assets/images/IMG_2162.jpeg' | relative_url }}" alt="profile-icon" width=50% height=50%></img>
+    <img src="{{ './assets/images/IMG_2162.jpeg' | relative_url }}" alt="profile-icon" width=50% height=50%></img>
   </div>
   <div class="homeContentString">
     {% capture readme %}{% include_relative soukosouko/README.md %}{% endcapture %}
