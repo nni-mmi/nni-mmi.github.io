@@ -49,6 +49,7 @@
   background-color: #242526;
   border: 1px solid #837969;
   border-radius: 12px;
+  display: grid;
 }
 
   {% comment %}/*
@@ -65,7 +66,7 @@
   background-color: #222222;
   border: 1px solid #837969;
   border-radius: 12px;
-  {% comment %}/*position: relative;*/{% endcomment %}
+  {% comment %}/*position: relative;*/{% endcomment %};
   display: grid;
   justify-items: center;
   padding-bottom: 2rem;
@@ -110,9 +111,9 @@
   overflow-wrap: anywhere;
 }
 
-/*.listOfLastedArticles__list{
-  padding: clamp(0.5rem, 0.5vh, 1rem);
-}*/
+.listOfLastedArticles__list{
+  padding-left: 0.1rem;
+}
   
 .listOfPostsByTagAreaOnSideBar{
   min-height: 0;
