@@ -2,14 +2,20 @@
 layout: myDefaultPageUseJekyll
 title: "インデントのスペース何文字バナシ"
 date: 2026-12-27 18:02:31 +0900
-updated: 2026-12-28 16:59:59 +0900
+updated: 
+  - date : 2026-12-27 21:52:30 +0900
+    note : 文末編集履歴を参照
+  - date : 2026-12-28 16:59:59 +0900
+    note : タグ等の内容外の編集だったかと
+  - date : 2026-12-29 18:36:07 +0900
+    note : タグやアプデやカテゴリ等の内容外の編集
 article_id: 6
 published: true
 tags:
-  - codingRules
-  - programing
+  - コーディング
+  - プログラミング
 categories:
-  - programing
+  - コーディング
 ---
 
 # インデント何文字問題
