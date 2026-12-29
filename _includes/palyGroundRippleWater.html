@@ -1,0 +1,75 @@
+<div id="water" data-mode="0"></div>
+
+<style>
+  #water {
+    position: relative;
+    height: 320px;
+    overflow: hidden;
+    touch-action: none;
+    background: radial-gradient(ellipse, #4ebbe1, #075477);
+  }
+
+  #water[data-mode="1"] {
+    background: radial-gradient(ellipse, #a7f2f6, #168bb4);
+  }
+
+  #water[data-mode="2"] {
+    background: radial-gradient(ellipse, #286f96, #061f48);
+  }
+
+  #water::before {
+    content: "";
+    position: absolute;
+    inset: -50%;
+    background: repeating-radial-gradient(
+      ellipse, transparent 0 24px, #ffffff25 25px 27px, transparent 28px 50px
+    );
+    animation: drift 18s linear infinite;
+  }
+
+  @keyframes drift {
+    to { transform: rotate(360deg); }
+  }
+
+  .ripple {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #ffffffaa;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    animation: ripple .8s ease-out forwards;
+    pointer-events: none;
+  }
+
+  @keyframes ripple {
+    to { transform: translate(-50%, -50%) scale(9); opacity: 0; }
+  }
+</style>
+
+<script>
+(() => {
+  const water = document.querySelector("#water");
+  let startX = 0;
+
+  water.addEventListener("pointerdown", e => {
+    water.setPointerCapture(e.pointerId);
+    startX = e.clientX;
+
+    const r = water.getBoundingClientRect();
+    const ripple = document.createElement("i");
+    ripple.className = "ripple";
+    ripple.style.left = `${e.clientX - r.left}px`;
+    ripple.style.top = `${e.clientY - r.top}px`;
+    water.append(ripple);
+    ripple.onanimationend = () => ripple.remove();
+  });
+
+  water.addEventListener("pointerup", e => {
+    if (Math.abs(e.clientX - startX) > 40) {
+      const mode = Number(water.dataset.mode);
+      water.dataset.mode = (mode + 1) % 3;
+    }
+  });
+})();
+</script>
