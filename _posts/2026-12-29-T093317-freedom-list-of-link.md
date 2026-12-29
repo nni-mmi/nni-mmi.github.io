@@ -5,6 +5,8 @@ date: 2026-12-29 09:33:17 +0900
 updated: 
   - date: 2026-12-29 09:44:25 +0900
     note: 初版仮保存時を初回更新時としま
+  - date: 2026-12-29 11:02:39 +0900
+    note: とりあえずひと段落ぐらい貼った
 article_id: 8
 published: true
 tags:
@@ -164,24 +166,14 @@ API使ったり何らかのRPA導入とか手段を限らなきゃ幾らで方�
 - JavaScript 基礎編 (ブラウザオブジェクト / DOM) #初学者 - Qiita(2022年12月08日 投稿日 2022年12月02日)
   <https://qiita.com/Nao52/items/c6b7531b85a5e4a6c8dc>
 
-- 
+- Javascriptでブラウザ（Chrome・IE・Edge・FireFox・Safari）を判定する方法 | LOG BOOK | クライマー株式会社の活動・技術ログ(2021.11.24)
+  <https://dev.c-limber.co.jp/articles/3731>
 
-- 
+- 【JavaScript】無名関数とは/即時関数とは #JavaScript - Qiita(2018年07月21日 投稿日 2018年07月19日)
+  <https://qiita.com/hir1524/items/a270b00c420ed96f02f0>
 
-- 
-
-- 
-
-- 
-
-- 
-
-- 
-
-
-
-
-
+- JavaScript 〜ブラウザオブジェクトを操作してみよう〜 #新人プログラマ応援 - Qiita(2016年11月01日 投稿日 2016年10月29日)
+  <https://qiita.com/shigeru_cw/items/39773a48283616679866>
 
 #### URL取得
 
@@ -203,31 +195,23 @@ API使ったり何らかのRPA導入とか手段を限らなきゃ幾らで方�
 - tabs.Tab - Mozilla | MDN(2026年10月6日)  
   <https://developer.mozilla.org/ja/docs/Mozilla/Add-ons/WebExtensions/API/tabs/Tab>
 
-- 
+- [JS] Tabキーによる移動を禁止してTabを入力する。 #JavaScript - Qiita(2018年01月10日 投稿日 2018年01月10日)
+  <https://qiita.com/nisda/items/da1cc0cfdaebe789d047>
 
-- 
+- JavaScriptでページタイトルとURLを取得（permissions "tabs"） #Firefox - Qiita(2018年06月26日 投稿日 2018年06月26日)
+  <https://qiita.com/keniooi/items/e26fb275c80a13974617>
 
-- 
+- タブ #JavaScript - Qiita(2023年11月08日)
+  <https://qiita.com/meme_mumu/items/74b1565339ac8f4f42bc>
 
-- 
+- [JavaScript] postMessageでクロスドメインメッセージ通信 #HTML5 - Qiita(2018年02月10日 投稿日 2015年06月05日)
+  <https://qiita.com/yasumodev/items/d339a875b4b9bf65d156>
 
-- 
+- 【JavaScript】PostMessageを使ったクロスドメインでのデータ通信｜ブログ｜スターフィールド株式会社(2020.02.13)
+  <https://sterfield.co.jp/blog/dev-knowledge-3632/>
 
-- 
-
-- 
-
-- 
-
-- 
-
-- 
-
-- 
-
-- 
-
-- 
+- 【JavaScript】クロスオリジンのウィンドウ間でメッセージを送受信する Cross-document messaging – webfrontend.ninja(2022年7月14日)
+  <https://webfrontend.ninja/js-cross-document-messaging/>
 
 #### 時間表記方法のISO規格
 
