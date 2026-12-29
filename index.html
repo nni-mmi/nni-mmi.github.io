@@ -4,8 +4,8 @@ title: NNI-MMI-MINI-NII-KKI
 ---
 
 <div class="homeContentGridBox">
-  <div class="homeContentIconImg">
-    <img src="assets/images/IMG_2162.jpeg" alt="profile-icon">
+  <div class="homeContentIconImgDiv">
+    <img class="homeContentIconImg" src="assets/images/IMG_2162.jpeg" alt="profile-icon" width=50%; height=200%; >
   </div>
   <div class="homeContentString">
     {% capture readme %}{% include README.md %}{% endcapture %}
@@ -25,9 +25,7 @@ title: NNI-MMI-MINI-NII-KKI
   max-height: auto;*/
 }
 
-.homeContentIconImg{
-  width: 50%;
-  height: 200%;
+.homeContentIconImgDiv{
   /*
   width: auto;
   height: auto;
@@ -36,6 +34,10 @@ title: NNI-MMI-MINI-NII-KKI
   max-width: auto;
   max-height: auto;
   */
+}
+
+.homeContentIconImg{
+  
 }
 
 .homeContentString{
