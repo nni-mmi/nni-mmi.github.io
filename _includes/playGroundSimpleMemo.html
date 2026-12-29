@@ -3,11 +3,11 @@
 <textarea id="memo" rows="12" cols="50" placeholder="メモを入力"></textarea>
 
 <script>
-const memo = document.querySelector("#memo");
-const key = "simple-memo";
-
-memo.value = localStorage.getItem(key) || "";
-memo.addEventListener("input", () => {
-  localStorage.setItem(key, memo.value);
-});
+  const memo = document.querySelector("#memo");
+  const key = "simple-memo";
+  
+  memo.value = localStorage.getItem(key) || "";
+  memo.addEventListener("input", () => {
+    localStorage.setItem(key, memo.value);
+  });
 </script>
