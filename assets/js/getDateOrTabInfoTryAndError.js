@@ -1,6 +1,6 @@
 <script>
     
-  (() => {
+  export function run(){
     
     {% comment %}/*
     let numTest2 = 314
@@ -28,9 +28,12 @@
 
     let stringCurrentDate = ' '+year+'-'+month+'-'+date+'-'+hours+':'+minutes+':'+second+' +0900 '+weekday[day];
 
-    const data = stringCurrentDate;
-    alert(data);
-    navigator.clipboard?.writeText(`${data}`);
+    
+    (() => {
+      const data = stringCurrentDate;
+      alert(data);
+      navigator.clipboard?.writeText(`${data}`);
+    })();
       
 {% comment %}/*
   let currentTab = browser.tabs.getCurrent()
@@ -58,6 +61,6 @@
   strMdTtlAUrl = 0
 {% comment %}*/
 
-  })();
+  }
       
 </script>
