@@ -1,7 +1,7 @@
   <div class="layout">
     <aside class="sidebar">
       <div class="profile">
-        <h2 class="profile__site-title">{{ site.title }}</h2>
+        <h2>{{ site.title }}</h2>
       </div>
       <div class="listOfLastedArticles">
         <h2>最新記事</h2>
@@ -39,9 +39,9 @@
 }
 
 .sidebar {
-  /*{% comment %}*//*display: grid;
+  {% comment %}/*display: grid;
   grid-template-rows: repeat(auto-fit, minmax(110px, 1fr));
-  gap: 1rem;*//*{% endcomment %};*/
+  gap: 1rem;*/{% endcomment %};
   min-width: 0;
   padding: clamp(0.5rem, 2vw, 1.25rem);
   color: #E5E3E4;
@@ -49,50 +49,25 @@
   border: 1px solid #837969;
   border-radius: 12px;
 }
-  
-/*  {% comment %}*//*
-*//*{% endcomment %};*/
-   
-/*{% comment %}{% endcomment %};*/
 
-/*{% comment %}*//*#1a1a1a*//*{% endcomment %}*/
-  
+  {% comment %}/*
+*/{% endcomment %};
+   
+{% comment %}{% endcomment %};
+
 .profile{
-  /*{% comment %}*//*display: block;*//*{% endcomment %};*/
+  {% comment %}/*display: block;*/{% endcomment %};
   min-height: 0;
   padding: clamp(0.5rem, 2vh, 1.25rem);
   margin: 1rem 0.5rem;
   color: #E5E3E4;
-  /*{% comment %}*//*background-color: #222222;*//*{% endcomment %}*/
+  background-color: #222222;
   border: 1px solid #837969;
   border-radius: 12px;
-  /*{% comment %}*//*position: relative;*//*{% endcomment %}*/
-  background: url("assets/images/IMG_2162.jpeg");
 }
 
-.profile::before {
-  content: '';
-  /*{% comment %}*//*position: absolute;*//*{% endcomment %}*/
-  top: 0;
-  right: 0;
-  bottom: 0;
-  left: 0;
-  background-color: rgba(34, 34, 34, 0.5);
-}
-
-.profile__site-title{
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  font-size: 30px;
-  font-weight: bold;
-  letter-spacing: 5px;
-  color: #E5E3E4;
-}
-  
 .listOfLastedArticles{
-  /*{% comment %}*//*display: block;*//*{% endcomment %}*/
+  {% comment %}/*display: block;*/{% endcomment %};
   min-height: 0;
   font-size: 0.75rem;
   padding: clamp(0.5rem, 0.1vh, 1rem);
@@ -104,9 +79,9 @@
   overflow-wrap: anywhere;
 }
 
-/*{% comment %}*//*.listOfLastedArticles__list{
+/*.listOfLastedArticles__list{
   padding: clamp(0.5rem, 0.5vh, 1rem);
-}*//*{% endcomment %}*/
+}*/
   
 .listOfPostsByTagAreaOnSideBar{
   min-height: 0;
@@ -126,6 +101,6 @@
   color: #E5E3E4;
   border: 1px solid #837969;
   border-radius: 12px;
-  /*{% comment %}*//*white-space: pre-wrap;*//*{% endcomment %}*/
+  {% comment %}/*white-space: pre-wrap;*/{% endcomment %};
 }
 </style>
