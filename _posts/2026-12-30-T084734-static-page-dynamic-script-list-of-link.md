@@ -8,7 +8,9 @@ updated:
   - date: 2026-12-30 09:04:02 +0900
     note: 五十五行まで
   - date: 2026-12-30 09:14:17 +0900
-    note: 123gyou
+    note: 123gyoumade
+  - date: 2026-12-30 09:29:55 +0900
+    note: 165行まで
 article_id: 10
 published: true
 tags:
@@ -121,6 +123,51 @@ categories:
 <https://tympanus.net/codrops/2019/02/19/svg-filter-effects-creating-texture-with-feturbulence/>
 <https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/feTurbulence>
 <https://tympanus.net/codrops/2019/02/19/svg-filter-effects-creating-texture-with-feturbulence/>
+<https://www.bram.us/2021/09/16/grainy-gradients/>
+<https://oreillymedia.github.io/Using_SVG/extras/ch16-feTurbulence.html>
+<https://blog.greggant.com/posts/2018/06/22/pure-css-scss-wave-ripple-animation.html>
+<https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Drawing_shapes>
+<https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events/Using_Pointer_Events>
+<https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events>
+<https://tcd-theme.com/2022/07/javascript-dom-queryselector.html>
+<https://devdoc.net/web/developer.mozilla.org/en-US/docs/Web/API/Canvas.html>
+<https://developer.mozilla.org/en-US/docs/Web/API/Window/requestAnimationFrame>
+<https://dev.to/dianale/animated-sky-using-css-keyframes-gradients-and-transform-bmp>
+<https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Images/Using_gradients>
+<https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Animations>
+<https://oreillymedia.github.io/Using_SVG/extras/ch16-feTurbulence.html>
+<https://www.smashingmagazine.com/2021/09/deep-dive-wonderful-world-svg-displacement-filtering/>
+<https://developer.mozilla.org/en-US/docs/Web/API/Clipboard/writeText>
+<https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/activeTab_permission>
+<https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Working_with_the_Tabs_API>
+<https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/Using_web_workers>
+<https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API/Using_the_Web_Storage_API>
+<https://developer.mozilla.org/en-US/docs/Web/API/Worker/postMessage>
+<https://developer.mozilla.org/ja/docs/Learn_web_development/Core/Structuring_content>
+<https://developer.mozilla.org/ja/docs/Learn_web_development/Core/Styling_basics>
+<https://developer.mozilla.org/ja/docs/Learn_web_development/Core/Scripting>
+<https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/position>
+<https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Images/Using_gradients>
+<https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/aspect-ratio>
+<https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Animations>
+<https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/touch-action>
+<https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial>
+<https://developer.mozilla.org/en-US/docs/Web/API/Clipboard/writeText>
+<https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/Using_web_workers>
+<https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP>
+<https://developer.mozilla.org/en-US/docs/Web/API/Element/innerHTML>
+<https://developer.chrome.com/docs/extensions/reference/api/tabs?hl=ja>
+<https://developer.mozilla.org/ja/docs/Web/API/Window/requestAnimationFrame>
+<https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Global_Objects/Math/random>
+<https://developer.mozilla.org/ja/docs/Web/CSS/Reference/Properties/transform>
+<https://developer.mozilla.org/ja/docs/Web/CSS/Reference/At-rules/@keyframes>
+<https://developer.mozilla.org/ja/docs/Web/HTML/Reference/Elements>
+<>
+<>
+<>
+<>
+<>
+<>
 <>
 <>
 <>
