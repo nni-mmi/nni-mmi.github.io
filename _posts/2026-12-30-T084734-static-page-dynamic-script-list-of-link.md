@@ -11,6 +11,8 @@ updated:
     note: 123gyoumade
   - date: 2026-12-30 09:29:55 +0900
     note: 165行まで
+  - date: 2026-12-30 09:36:37 +0900
+    note: 時間切れまで
 article_id: 10
 published: true
 tags:
@@ -162,23 +164,30 @@ categories:
 <https://developer.mozilla.org/ja/docs/Web/CSS/Reference/Properties/transform>
 <https://developer.mozilla.org/ja/docs/Web/CSS/Reference/At-rules/@keyframes>
 <https://developer.mozilla.org/ja/docs/Web/HTML/Reference/Elements>
-<>
-<>
-<>
-<>
-<>
-<>
-<>
-<>
-<>
-<>
-<>
-<>
-<>
-<>
-<>
-<>
-<>
-<>
-<>
-
+<https://developer.mozilla.org/ja/docs/Web/HTML/Reference/Global_attributes/id>
+<https://developer.mozilla.org/ja/docs/Web/HTML/Reference/Global_attributes/class>
+<https://developer.mozilla.org/ja/docs/Web/HTML/Reference/Global_attributes/data-*>
+<https://developer.mozilla.org/ja/docs/Web/CSS/Guides/Selectors>
+<https://developer.mozilla.org/ja/docs/Web/CSS/Guides/Cascading_variables/Using_custom_properties>
+<https://developer.mozilla.org/ja/docs/Web/CSS/Reference/Selectors/Pseudo-elements>
+<https://developer.mozilla.org/ja/docs/Web/CSS/Reference>
+<https://developer.mozilla.org/ja/docs/Web/CSS/Guides/Values_and_units>
+<https://developer.mozilla.org/ja/docs/Web/API/Document>
+<https://developer.mozilla.org/ja/docs/Web/API/Element>
+<https://developer.mozilla.org/ja/docs/Web/API/Element/getBoundingClientRect>
+<https://developer.mozilla.org/ja/docs/Web/API/CSSStyleDeclaration/setProperty>
+<https://developer.mozilla.org/ja/docs/Web/API/Element/setPointerCapture>
+<https://developer.mozilla.org/ja/docs/Web/API/AnimationEvent>
+<https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Global_Objects/Date/now>
+<https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Global_Objects/Number>
+<https://developer.mozilla.org/ja/>
+<https://ja.wikipedia.org/wiki/MDN_Web_Docs>
+<https://qiita.com/vare/items/6b998ab90194b473286e>
+<https://id.javascript.info/pointer-events>
+<https://blog.8bit.co.jp/?p=16397>
+<https://kumaweb-d.com/blog/css-animate/>
+<https://qiita.com/kitikitchen/items/2fb4159f610976414c66>
+<https://qiita.com/mizno/items/3c384a90fb8b85882796>
+<https://qiita.com/G0nta/items/841a9903a9f45bec0ccf>
+<https://qiita.com/yukiTTT/items/92f2f3910a333ff2d8a1>
+時間切れ
